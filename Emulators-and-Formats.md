@@ -408,6 +408,12 @@ Category|Information
 Standalone Emulators| Dolphin, Dolphin MMJ, Dolphin MMJR, Dolphin MMJR2, Dolphin MMJR3
 Format|.iso, .rvz, .nkit|
 
+## Nintendo WiiU
+Category|Information
+:-------|:----------
+Standalone Emulators|Cemu
+Format|.elf, .iso, .rpx, .wua, .wud, .wuhb, .wux
+
 ## Oberon RISC Emulator
 Category|Information
 :-------|:----------
