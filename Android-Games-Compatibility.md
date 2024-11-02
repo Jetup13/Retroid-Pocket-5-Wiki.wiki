@@ -1,0 +1,27 @@
+# Glossary 
+
+> Playable
+
+Item|Note|
+:---:|:---|
+🟩|Playable with little to no issues
+🟦|Playable with minor FPS dips, graphical errors, or has issues launching.
+🟧|Playable with consistent FPS dips & graphical errors. Some might not find it an enjoyable experience
+🟥|Not playable or enjoyable experience
+🟪|Flagged by Google as unsupported. Use [AuroraStore](https://github.com/Jetup13/Retroid-Pocket-4-Plus-Wiki/wiki/Useful-Programs#aurorastore) to download
+
+> Controller
+
+Item|Note|
+:---:|:---|
+🟩|Full controller support with menu navigation
+🟧|Partial controller support (no menu navigation, requires heavy/partial touch usage)
+🟥|Touch only
+
+# Games
+
+Game Name|Playable|Controller Support|Fixes/Notes|
+:--------|:------:|:-----------------:|:----------|
+[CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
+[GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟦|🟩|Graphical Errors. Needs more testing
+[Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
