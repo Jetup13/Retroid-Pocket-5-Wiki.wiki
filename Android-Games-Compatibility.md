@@ -22,8 +22,10 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
+[Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟦|🟩|Graphical Errors. Needs more testing
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
+[Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
