@@ -36,9 +36,10 @@ Require BIOS|apple2.zip, apple2p.zip, apple2e.zip, apple2ee.zip, apple2c.zip, ap
 Category|Information
 :-------|:----------
 Libretro Cores| Final Burn Neo, Final Burn Alpha, Flycast, MAME-current, MAME 2000, MAME 2003 Midway, MAME 2003, MAME 2010
+Standalone|MAME4droid, MAME4droid 2024
 Format|.zip, .7z
 BIOS Folder Name (Final Burn)|`RetroArch\system\fbneo\`, `RetroArch\system\fbneo\cheats\`, `RetroArch\system\fbneo\samples\`
-BIOS Folder Name (MAME)|`RetroArch\system\mame2003-plus\samples\`
+BIOS Folder Name (MAME)|`RetroArch\system\mame\bios\`, `RetroArch\system\mame2003-plus\samples\`
 Required BIOS|bubsys.zip, cchip.zip, channelf.zip, coleco.zip, decocass.zip, fdsbios.zip, isgsm.zip, midssio.zip, msx.zip, namcoc69.zip, namcoc70.zip, namcoc75.zip, neocdz.zip, neogeo.zip, ngp.zip, nmk004.zip, pgm.zip, skns.zip, spec128.zip, spec128k.zip, spec48k.zip, spectrum.zip, ym2608.zip
 
 ## Arduboy
@@ -389,12 +390,28 @@ Libretro Cores| PokeMini
 Format|.min, .zip
 Optional BIOS| bios.min
 
+## Nintendo Satellaview
+Category|Information
+:-------|:----------
+Libretro Cores| Beetle Supafraust, bsnes, bsnes-jg, bsnes-mercury (Balanced), bsnes-mercury (Performance), Messen-S, Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 
+Standalone Emulators| Snes9x EX+
+Format|.bs, .bsx, .smc, .sfc, .zip, .7z
+Required BIOS|BS-X.bin
+
+
 ## Nintendo SNES
 Category|Information
 :-------|:----------
-Libretro Cores| Beetle Supafraust, bsnes, bsnes-mercury (Balanced), bsnes-mercury (Performance), Messen-S, Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 
+Libretro Cores| Beetle Supafraust, bsnes, bsnes-jg, bsnes-mercury (Balanced), bsnes-mercury (Performance), Messen-S, Snes9x 2002, Snes9x 2005, Snes9x 2005 Plus, Snes9x 2010 
 Standalone Emulators| Snes9x EX+, SuperRetro16, SNESDroid, MultiSneS16, EmuSNES XL
-Format|.smc, .sfc, .zip, .7z|
+Format|.smc, .sfc, .zip, .7z
+
+## Nintendo Switch
+Category|Information
+:-------|:----------
+Standalone Emulators| Yuzu, Sudachi, Suyu, Strato, Skyline
+Format|.nro, .nso, .nca, .xci, .nsp
+Required BIOS|prod.keys, title.keys
 
 ## Nintendo Virtual Boy
 Category|Information
@@ -632,6 +649,13 @@ Category|Information
 Libretro Cores| PPSSPP 
 Standalone Emulators| PPSSPP, PPSSPP-Gold
 Format|.iso, .cso, .pbp, .chd|
+
+## Sony PlayStation Vita
+Category|Information
+:-------|:----------
+Standalone Emulators| Vita3k
+Format|.pkg, .zip, .vpk
+Required BIOS|PSVUPDAT.PUP, PSP2UPDAT.PUP
 
 ## Thomson MO/TO
 Category|Information
