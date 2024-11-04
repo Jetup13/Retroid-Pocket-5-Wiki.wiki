@@ -178,19 +178,21 @@ Apk|[Download](https://github.com/RSDKModding/RSDKv5-Decompilation)
 
 Requirements|Notes
 :-----------|:----
-Tomb Raider 1|[Steam](https://store.steampowered.com/app/224960/Tomb_Raider_I/), [GOG](https://www.gog.com/en/game/tomb_raider_123), PSX, Saturn or Android.
 Apk|[Download](https://github.com/XProger/OpenLara/releases)
 
 <details>
 <summary>Tomb Raider Install Steps</summary>
 
-* Create `OpenLara\` folder in the internal storage
-* Create these folders inside `OpenLara`: `\level\1\`, `\audio\1\`, & `\video\1\`
-* Copy level and title screen files (*.PHD, *.PSX, *.PCX, *.PNG, *.RAW) into `OpenLara\level\1\` folder
-* Copy audio files (track_*.ogg, track_*.mp3) into `OpenLara\audio\1\` folder
-* Copy video files (*.rpl) into `OpenLara\video\1\`
-* Install OpenLara.apk and start!
-* There's also a readme in the download on how to obtain your legal copies.
+* Download [OpenLara_android.zip](https://github.com/XProger/OpenLara/releases/download/latest/OpenLara_android.zip) and extract it
+* Open Readme.txt and follow the instructions
+* Install OpenLara.apk once and let it crash
+* Place folders mention in wiki in `/Android/data/com.xproger.openlara/files/`
+* `/Android/data/com.xproger.openlara/files/audio/*`
+* `/Android/data/com.xproger.openlara/files/DELDATA/*`
+* `/Android/data/com.xproger.openlara/files/FMV/*`
+* `/Android/data/com.xproger.openlara/files/PSXDATA/*`
+* Tap & Hold OpenLara app icon > App Info > Permissions > Allow all permissions in each category
+* Launch OpenLara and enjoy!
 
 </details>
 
