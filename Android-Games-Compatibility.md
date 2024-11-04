@@ -29,5 +29,6 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
+[Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
 [Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
