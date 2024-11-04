@@ -18,5 +18,5 @@ Item|Note|
 
 Game|Playable|Emulator|Fixes/Notes
 :---|:------:|:-----:|:----------
-Bomb Rush Cyberfunk|🟦|Sudachi 1.0.11|Crash once but gameplay was fine after
+Bomb Rush Cyberfunk|🟦|Sudachi 1.0.11|Crashed once & has minor graphical issues but gameplay was fine
 King of Fighters XIII, The - Global Match|🟩|Sudachi 1.0.11|
