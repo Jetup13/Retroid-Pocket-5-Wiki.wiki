@@ -1,0 +1,22 @@
+# Glossary
+
+Notes|
+:---|
+Retroid Pocket 5|
+High Performance Mode|
+15 Minutes Playtime or until constant |crash|
+Default settings used unless noted|
+
+Item|Note|
+:---:|:---|
+🟩|Playable with little to no issues (Game is enjoyable to play)
+🟦|Playable with minor FPS dips, graphical errors, or has issues in non-essential areas. 
+🟧|Playable with consistent FPS dips &/or graphical errors. Some might not find it an enjoyable experience
+🟥|Not playable or enjoyable experience
+
+# Games
+
+Game|Playable|Emulator|Fixes/Notes
+:---|:------:|:-----:|:----------
+Bomb Rush Cyberfunk|🟦|Sudachi 1.0.11|Crash once but gameplay was fine after
+King of Fighters XIII, The - Global Match|🟩|Sudachi 1.0.11|
