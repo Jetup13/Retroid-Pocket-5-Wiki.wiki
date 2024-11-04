@@ -24,9 +24,10 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
-[GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟧|🟩|[Graphical Errors](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/gris1.png). Needs more testing
-[Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟧🟪|🟩|[Graphical Errors](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/hyperlight1.png). Requires Aurora Store
+[GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟧|🟩|[Graphical errors in some sections](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/gris1.png). Needs more testing
+[Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟧🟪|🟩|[Graphical errors in some sections](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/hyperlight1.png). Requires Aurora Store
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
+[Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
 [Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
