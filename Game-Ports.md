@@ -161,16 +161,15 @@ Apk|[Download](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation/act
 Requirements|Notes
 :-----------|:----
 Sonic Mania|[Steam](https://store.steampowered.com/app/584400/Sonic_Mania/), [Epic Games](https://store.epicgames.com/en-US/p/sonic-mania)
-Apk|[Download](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/RSDK.zip)
-Video|[Gameplay](https://youtu.be/zkF1zKpNNU8)
+Apk|[Download](https://github.com/RSDKModding/RSDKv5-Decompilation)
 
 <details>
 <summary>Sonic Mania Install Steps</summary>
 
-* Install the modified apk, launch, & give it permissions.
-* Navigate to the `RSDK/v5/` folder in you internal storage.
+* Create a these folders on your device: `RSDK/v5/`
+* Navigate to the `RSDK/v5/` folder on your device.
 * Place your Sonic Mania `Data.rsdk` file inside the `RSDK/v5/` folder.
-* Place the mods folder inside the `RSDK/v5/` folder.
+* install apk, navigate to the inside of your `RSDK/v5/` folder
 * Start game and enjoy!
 
 </details>
