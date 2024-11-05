@@ -1,0 +1,31 @@
+# Glossary
+
+* All games tested using the following unless noted:
+
+Note|
+:-|
+[NetherSX2](https://github.com/Trixarian/NetherSX2-patch)|
+Optimal Defaults|
+Vulkan Video Backend|
+Retroid Pocket 5|
+High Performance Mode|
+15 Minute Playtime|
+
+Item|Note|
+:---:|:---|
+🟩|Playable with little to no issues (Game is enjoyable to play)
+🟦|Playable with minor FPS dips, graphical errors, or has issues in non-essential areas. 
+🟧|Playable with consistent FPS dips &/or graphical errors. Some might not find it an enjoyable experience
+🟥|Not playable or enjoyable experience
+🇺🇸|NTSC-U
+🇪🇺|PAL
+🇯🇵|NTSC-J
+
+# Game List
+
+Game|Region|Playable|Fixes/Notes
+:---|:----:|:------:|:----------
+Gran Turismo 3 - A-Spec|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic) (Seems fine but needs heavy testing to be certain)
+Gran Turismo 4|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic) (Seems fine but needs heavy testing to be certain)
+Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
+Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
