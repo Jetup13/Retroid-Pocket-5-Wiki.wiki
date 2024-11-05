@@ -12,6 +12,13 @@
 * `3D hall sticks`
 * `Wi-Fi 6 & BT 5.1`
 
+> Colors
+
+* GC
+* 16bit
+* Black
+* White
+
 # Firmware
 
 Version|Date|Note/Changes|
