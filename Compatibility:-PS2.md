@@ -25,7 +25,15 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+Burnout 3 - Takedown|🇺🇸|🟩|
+Dynasty Warriors 5|🇺🇸|🟩|
+Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
+Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Gran Turismo 3 - A-Spec|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic) (Seems fine but needs heavy testing to be certain)
 Gran Turismo 4|🇺🇸|🟦|Hardware Download Mode > Unsynchronized (Non-Deterministic) (Seems fine but needs heavy testing to be certain)
+Jak 3|🇺🇸|🟥|Hardware Download Mode > Unsynchronized (Non-Deterministic) (Not an enjoyable performance. Might need pnach file)
+Max Payne|🇺🇸|🟩|System Settings > EE Cycle Rate > 180%
+Soulcalibur II|🇺🇸|🟩|
+SSX 3|🇺🇸|🟩|Use OpenGL Video Backend
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
