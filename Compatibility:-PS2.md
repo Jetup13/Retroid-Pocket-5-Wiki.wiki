@@ -33,6 +33,7 @@ Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (
 Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
+Need for Speed - Underground|🇺🇸|🟩|
 Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
