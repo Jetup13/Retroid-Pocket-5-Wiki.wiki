@@ -30,7 +30,9 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟥|🟥|Black Screen
+[Max Payne](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|🟩|
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
+[Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|`Settings > Button Position > Controller Buttons > Enable Controller Mode > PS5 Buttons`. L2/R2 Mode must be set to Digital or Both
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟩|🟩|Game lose's audio when an ad appears
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
