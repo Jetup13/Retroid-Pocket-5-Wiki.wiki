@@ -2,11 +2,13 @@
 
 * All games tested using the following unless noted:
 
-Note|
-:-|
+Option|Note
+:-|:----
 XEMU|
 ROCKNIX|
 Retroid Pocket 5|
+Scaling Profile: `Performance`|Unsure if this is currently working
+GPU Performance Profile: `Best Performance`|Unsure if this is currently working
 
 Item|Note|
 :---:|:---|
@@ -22,4 +24,4 @@ Item|Note|
 
 Game|Region|Playable|Notes
 :---|:----:|:------:|:--------
-JSRF - Jet Set Radio Future|🇺🇸|🟧|Seems more than playable with a few FPS drops but there are hard scratching noises 
+JSRF - Jet Set Radio Future|🇺🇸|🟦|Seems more than playable with a few FPS drops but there are harsh scratching noises
