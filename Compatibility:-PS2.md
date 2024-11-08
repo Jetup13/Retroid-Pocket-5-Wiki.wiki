@@ -38,3 +38,7 @@ Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
+
+# Linux
+
+* Under construction
