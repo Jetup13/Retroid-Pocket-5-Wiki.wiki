@@ -22,3 +22,4 @@ Bomb Rush Cyberfunk|🟦|Sudachi 1.0.11|Unused|Crashed once & has minor graphica
 King of Fighters XIII, The - Global Match|🟩|Sudachi 1.0.11|Unused|
 Octopath Traver|🟧|Sudachi 1.0.11|Mesa Turnip Driver v24.3.0 R2| FPS dips in parts of the overworld and some battle effects. Needs heavy testing
 Pokken Tournament DX|🟧|Sudachi 1.0.11|Mesa Turnip Driver v24.3.0 R2|FPS dips to 45~52 but is playable. Requires update to get past the name screen
+Tetris Effect - Connected|🟦|Sudachi 1.0.11|Mesa Turnip Driver v24.3.0 R2|Even with the FPS going down to 26FPS on some levels it's very playable. Crashed at around 1 hour of play
