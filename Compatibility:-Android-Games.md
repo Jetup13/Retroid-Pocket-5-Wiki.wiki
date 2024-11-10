@@ -24,7 +24,9 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
+[Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥|🟥|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
+[Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟧|🟥|[Graphical errors in some sections](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/dr1.png). Needs more testing
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|🟩|
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟧|🟩|[Graphical errors in some sections](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/gris1.png). Needs more testing
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟧🟪|🟩|[Graphical errors in some sections](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/hyperlight1.png). Requires Aurora Store
@@ -32,8 +34,10 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟥|🟥|Black Screen
 [Max Payne](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|🟩|
+[Neodori Forever](https://play.google.com/store/apps/details?id=com.crescentmoongames.neodori)|🟩|🟩|
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|`Settings > Button Position > Controller Buttons > Enable Controller Mode > PS5 Buttons`. L2/R2 Mode must be set to Digital or Both
+[RPG Asdivine Hearts](https://play.google.com/store/apps/details?id=kemco.execreate.asdivinehearts)|🟩|🟥|
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟩|🟩|Game lose's audio when an ad appears
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
