@@ -8,6 +8,7 @@ Note|
 Optimal Defaults|
 Vulkan Video Backend|
 Retroid Pocket 5|
+1.5x Upscale|
 High Performance Mode|
 15 Minute Playtime|
 
@@ -34,6 +35,7 @@ Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deter
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
 Need for Speed - Underground|🇺🇸|🟩|
+Ratchet & Clank|🇺🇸|🟩|
 Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
