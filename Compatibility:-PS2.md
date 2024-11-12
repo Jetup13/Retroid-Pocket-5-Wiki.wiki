@@ -34,7 +34,7 @@ Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (
 Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
-MotorStorm - Artic Edge||🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` and `Use OpenGL Video Backend`. Start of race can drop a few frames but more than playable
+MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` and `Use OpenGL Video Backend`. Start of race can drop a few frames but more than playable
 Need for Speed - Underground|🇺🇸|🟩|
 Ratchet & Clank|🇺🇸|🟩|
 Soulcalibur II|🇺🇸|🟩|
