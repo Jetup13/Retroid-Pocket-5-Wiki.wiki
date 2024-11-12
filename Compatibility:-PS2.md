@@ -4,7 +4,7 @@
 
 Note|
 :-|
-[NetherSX2](https://github.com/Trixarian/NetherSX2-patch)|
+[NetherSX2](https://github.com/Trixarian/NetherSX2-patch) 1.9 v4248|
 Optimal Defaults|
 Vulkan Video Backend|
 Retroid Pocket 5|
