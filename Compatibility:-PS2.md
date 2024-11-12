@@ -29,6 +29,7 @@ Game|Region|Playable|Fixes/Notes
 Burnout 3 - Takedown|🇺🇸|🟩|
 Dynasty Warriors 5|🇺🇸|🟩|
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
+God of War|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/God%20of%20War%20(USA).md)
 Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
