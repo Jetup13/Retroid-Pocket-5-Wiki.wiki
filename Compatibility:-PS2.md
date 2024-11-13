@@ -38,6 +38,7 @@ Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
 MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` and `Use OpenGL Video Backend`. Start of race can drop a few frames but more than playable
 Need for Speed - Underground|🇺🇸|🟩|
 Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ratchet%20%26%20Clank%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).md)/[Video](https://www.youtube.com/watch?v=pzWcUUmaraE)
+Sega Rally Championship|🇯🇵|🟦|[Note](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
 Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
