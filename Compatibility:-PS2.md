@@ -27,6 +27,7 @@ Item|Note|
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
 Burnout 3 - Takedown|🇺🇸|🟩|
+Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
 Dynasty Warriors 5|🇺🇸|🟩|
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
 God of War|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/God%20of%20War%20(USA).md)
