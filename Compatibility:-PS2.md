@@ -26,6 +26,7 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
 Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
 Dynasty Warriors 5|🇺🇸|🟩|
