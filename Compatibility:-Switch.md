@@ -4,7 +4,7 @@ Notes|
 :---|
 Retroid Pocket 5|
 High Performance Mode|
-15 Minutes Playtime or until constant |crash|
+15 Minutes Playtime or until constant crash|
 Default settings used unless noted|
 
 Item|Note|
