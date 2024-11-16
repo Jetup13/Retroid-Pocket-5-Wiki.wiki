@@ -22,8 +22,12 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
+[Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
+[Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
+[Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟧|🟩|[Graphical errors during opening cutscene](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/backtobed1.png). Needs more testing
+[Brawlhalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩|🟩|
 [Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥|🟥|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
 [Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟧|🟥|[Graphical errors in some sections](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/dr1.png). Needs more testing
