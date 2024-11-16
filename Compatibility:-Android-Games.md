@@ -33,6 +33,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟥|🟥|Black Screen
+[Marathon Trilogy (AlephOne)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#marathon-trilogy-alpha-one)|🟩|🟩|
 [Max Payne](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|🟩|
 [Neodori Forever](https://play.google.com/store/apps/details?id=com.crescentmoongames.neodori)|🟩|🟩|
 [Nuclear Throne Mobile](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#nuclear-throne-mobile)|🟩|🟩|`Settings > Controls > Gamepad > On`
