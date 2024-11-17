@@ -18,6 +18,23 @@ AM2R1.1.zip|md5 used:26256122e750d5a9a13f47d28e754f59
 
 </details>
 
+## Arx Fatalis (ArxLibertatis)
+
+Requirements|Notes
+:-----------|:----
+Arx Fatalis|[GOG](https://www.gog.com/en/game/arx_fatalis)/[Steam](https://store.steampowered.com/app/1700/Arx_Fatalis/)
+ArxLibertatis|[Download](https://github.com/sandstranger/ArxLibertatis-android-port)
+
+<details>
+<summary>ArxLibertatis Install Steps</summary>
+
+* Copy your Arx Fatalis install folder from your PC to your device
+* Install [ArxLibertatis](https://github.com/sandstranger/ArxLibertatis-android-port) apk
+* Select your Arx Fatalis folder on your device in the Game files setting
+* Run and enjoy
+
+</details>
+
 ## Half-Life (Xash3D)
 
 Requirements|Notes
