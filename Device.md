@@ -24,11 +24,12 @@
 Version|Date|Note/Changes|
 :------|:---|:-----------|
 1.0.0.31|N/A|Dev/Review Firmware|
+1.0.0.34|11/15/24|Retail Firmware|
 
 > Current Known Issues
 
-* Battery usage while in sleep mode, has not been fully optimized
-* Audio output is not properly routing to the external display while docked
-* Fast charging has not been fully optimized
-* Video codecs for game streaming have not been fully optimized
-* The new Retroid Launcher has not been fully optimized
+* ~Battery usage while in sleep mode, has not been fully optimized~
+* ~Audio output is not properly routing to the external display while docked~
+* ~Fast charging has not been fully optimized~
+* ~Video codecs for game streaming have not been fully optimized~
+* ~The new Retroid Launcher has not been fully optimized~
