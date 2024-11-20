@@ -36,6 +36,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
+[Legend of Zelda, The - Ocarina of Time (Ship of Harkinian)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#the-legend-of-zelda---ocarina-of-time-ship-of-harkinian)|🟩|🟩|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟩|🟥|
 [Marathon Trilogy (AlephOne)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#marathon-trilogy-alpha-one)|🟩|🟩|
