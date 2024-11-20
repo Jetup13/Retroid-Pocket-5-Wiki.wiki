@@ -265,12 +265,9 @@ Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).z64|D714580DD
 
 * Download the apk
 * Install the apk & launch it once so it will create the necessary folders
-* Download the PC Nightly build of [Ship of Harkinian](https://github.com/HarbourMasters/Shipwright#playtesting) & extract the folder
-* Place your Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).z64 inside the extracted folder
-* Run `soh.exe` and follow the instructions to extract assets
-* After assets are fully extracted copy the `oot.otr` & `soh.otr` files
-* Place the files in the `Android/data/com.dishii.soh/files/` folder
-* Launch and enjoy game!
+* Launch app again so it will create otr files.
+* Navigate to your `Legend of Zelda, The - Ocarina of Time (Europe) (En,Fr,De) (Rev 1).z64` once asked so it can decompile.
+* Enjoy
 
 </details>
 
