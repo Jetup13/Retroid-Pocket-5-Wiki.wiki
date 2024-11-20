@@ -27,14 +27,14 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Arx Fatalis (ArxLibertatis)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#arx-fatalis-arxlibertatis)|🟩|🟧|
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
-[Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟧|🟩|[Graphical errors during opening cutscene](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/backtobed1.png). Needs more testing
+[Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩|🟩|
 [Brawlhalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩|🟩|
 [Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥|🟥|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
-[Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟧|🟥|[Graphical errors in some sections](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/dr1.png). Needs more testing
+[Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟩|🟥|
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|🟩|
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
-[Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟧🟪|🟩|[Graphical errors in some sections](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-5-Wiki/main/images/games/hyperlight1.png). Requires Aurora Store
+[Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟥|🟥|Black Screen
