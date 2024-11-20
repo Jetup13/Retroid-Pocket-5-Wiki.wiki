@@ -37,7 +37,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
-[Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟥|🟥|Black Screen
+[Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟩|🟥|
 [Marathon Trilogy (AlephOne)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#marathon-trilogy-alpha-one)|🟩|🟩|
 [Max Payne](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|🟩|
 [Neodori Forever](https://play.google.com/store/apps/details?id=com.crescentmoongames.neodori)|🟩|🟩|
