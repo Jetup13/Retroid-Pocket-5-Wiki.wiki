@@ -25,6 +25,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
 [Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
 [Arx Fatalis (ArxLibertatis)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#arx-fatalis-arxlibertatis)|🟩|🟧|
+[Ash Echoes Global](https://play.google.com/store/apps/details?id=com.emagroups.ash)|🟩|🟥|
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
 [Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩|🟩|
@@ -36,6 +37,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
+[Legend of Neverland, The](https://play.google.com/store/apps/details?id=com.arkgames.ggplay.tlonglobal)|🟩|🟥|
 [Legend of Zelda, The - Ocarina of Time (Ship of Harkinian)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#the-legend-of-zelda---ocarina-of-time-ship-of-harkinian)|🟩|🟩|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟩|🟥|
@@ -45,10 +47,30 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Nuclear Throne Mobile](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#nuclear-throne-mobile)|🟩|🟩|`Settings > Controls > Gamepad > On`
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|`Settings > Button Position > Controller Buttons > Enable Controller Mode > PS5 Buttons`. L2/R2 Mode must be set to Digital or Both
+[Reverse: 1999](https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999)|🟩|🟥|
 [RPG Asdivine Hearts](https://play.google.com/store/apps/details?id=kemco.execreate.asdivinehearts)|🟩|🟥|
+[Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟩|🟩|Game lose's audio when an ad appears
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
+[Sword of Convallaria](https://play.google.com/store/apps/details?id=com.xd.ssrpgen)|🟩|🟩|
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
 [Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
+
+# Submit Entry
+
+* Create [GitHub issue](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/issues)
+* Use this title for issue report:
+
+```
+[Android] Name of game here
+```
+
+> Format
+
+```
+Game Name|Playable|Controller Support|Fixes/Notes|
+:--------|:------:|:-----------------:|:----------|
+[Name of game](Google Play, Amazon, itch.io, or GitHub link)|🟩🟦🟧🟥🟪|🟩🟧🟥|Notes, fixes, or video. Use txt document if can't be put into a sentence
+```
