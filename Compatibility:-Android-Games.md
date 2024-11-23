@@ -42,7 +42,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Final Fantasy VII](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVII)|🟩|🟩| * credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy VIII Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
-[Honkai: Star Rail](https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea)|🟩|🟩|`Phone Menu > Settings > Others > Switch Control Mode > Controller Mode`. Cannot be changed until you have loaded in.</br> Set `L2/R2 Mode: Analog` to use Ults with LT. * credit to [biomagnet](https://github.com/biomagnet)|
+[Honkai: Star Rail](https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea)|🟩|🟩|`Phone Menu > Settings > Others > Switch Control Mode > Controller Mode`. Cannot be changed until you have loaded in.</br> Set `L2/R2 Mode: Analog` to use Ults with LT. </br>* credit to [biomagnet](https://github.com/biomagnet)|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Legend of Neverland, The](https://play.google.com/store/apps/details?id=com.arkgames.ggplay.tlonglobal)|🟩|🟥|
