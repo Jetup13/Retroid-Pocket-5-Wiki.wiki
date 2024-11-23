@@ -34,7 +34,15 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
 [Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟩|🟥|
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|🟩|
+[Final Fantasy III (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIII_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy IV (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIV_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy VII](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVII)|🟩|🟩| * credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy VIII Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
+[Honkai: Star Rail](https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea)|🟩|🟩|`Phone Menu > Settings > Others > Switch Control Mode > Controller Mode`. Cannot be changed until you have loaded in.</br> Set `L2/R2 Mode: Analog` to use Ults with LT. * credit to [biomagnet](https://github.com/biomagnet)|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Legend of Neverland, The](https://play.google.com/store/apps/details?id=com.arkgames.ggplay.tlonglobal)|🟩|🟥|
@@ -52,6 +60,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟩|🟩|Game lose's audio when an ad appears
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
+[Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩|🟧|Some controller bugs introduced with 1.6 update. </br>* credit to [biomagnet](https://github.com/biomagnet)|
 [Sword of Convallaria](https://play.google.com/store/apps/details?id=com.xd.ssrpgen)|🟩|🟩|
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
