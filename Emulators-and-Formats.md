@@ -1016,3 +1016,29 @@ Download|
 4. Copy files to device
 5. Install ScummVM Daily build
 6. Add game to ScummVM as normal
+
+# Vita3k Frontend Support
+
+Progenerated Launcher File Downloads|
+:-------|
+[Daijishou .dpt Files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/vitadpt.zip)
+[ES-DE .psvita Files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/psvitaesde.zip)
+
+Daijishou Example:
+
+> 7'scarlet (USA) (Card).dpt
+
+```
+# Daijishou Player Template
+[vita_game_id] PCSE01168
+...
+```
+
+ES-DE Example:
+
+> 7'scarlet (USA) (Card).psvita
+
+```
+PCSE01168
+```
+
