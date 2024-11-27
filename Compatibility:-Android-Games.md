@@ -26,21 +26,26 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
 [Arx Fatalis (ArxLibertatis)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#arx-fatalis-arxlibertatis)|🟩|🟧|
 [Ash Echoes Global](https://play.google.com/store/apps/details?id=com.emagroups.ash)|🟩|🟥|
+[Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩|🟩|
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
-[Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩|🟩|
+[Bleach - Brave Souls](https://play.google.com/store/apps/details?id=com.klab.bleach)|🟩|🟥|
 [Brawlhalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩|🟩|
 [Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥|🟥|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
+[DEAD EYES](https://play.google.com/store/apps/details?id=com.loadcomplete.deadeyes)|🟩|🟥|Has support for left stick
 [Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟩|🟥|
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|🟩|
+[Devil May Cry - Peak of Combat](https://play.google.com/store/apps/details?id=com.nebulajoy.act.dmcpoc)|🟩|🟧|
+[Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟩|🟩|
+[EvoCreo - Pocket Monster Game](https://play.google.com/store/apps/details?id=ilmfinity.evocreo.main.android)|🟩|🟥|
 [Final Fantasy III (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIII_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IV (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIV_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
-[Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
-[Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
-[Final Fantasy VII](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVII)|🟩|🟩| * credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy VIII Remastered](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVIII)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy VII](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVII)|🟩|🟩| * credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Honkai: Star Rail](https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea)|🟩|🟩|`Phone Menu > Settings > Others > Switch Control Mode > Controller Mode`. Cannot be changed until you have loaded in.</br> Set `L2/R2 Mode: Analog` to use Ults with LT. </br>* credit to [biomagnet](https://github.com/biomagnet)|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
@@ -55,10 +60,10 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Nuclear Throne Mobile](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#nuclear-throne-mobile)|🟩|🟩|`Settings > Controls > Gamepad > On`
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|`Settings > Button Position > Controller Buttons > Enable Controller Mode > PS5 Buttons`. L2/R2 Mode must be set to Digital or Both
-[Reverse: 1999](https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999)|🟩|🟥|
 [RPG Asdivine Hearts](https://play.google.com/store/apps/details?id=kemco.execreate.asdivinehearts)|🟩|🟥|
-[Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
+[Reverse: 1999](https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999)|🟩|🟥|
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟩|🟩|Game lose's audio when an ad appears
+[Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
 [Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩|🟧|Some controller bugs introduced with 1.6 update. </br>* credit to [biomagnet](https://github.com/biomagnet)|
 [Sword of Convallaria](https://play.google.com/store/apps/details?id=com.xd.ssrpgen)|🟩|🟩|
