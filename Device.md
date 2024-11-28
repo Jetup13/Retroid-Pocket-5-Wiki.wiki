@@ -25,6 +25,7 @@ Version|Date|Note/Changes|
 :------|:---|:-----------|
 1.0.0.31|N/A|Dev/Review Firmware|
 1.0.0.34|11/15/24|Retail Firmware|
+1.0.0.51|11/26/24|1st OTA Update|
 
 > Current Known Issues
 
@@ -33,3 +34,19 @@ Version|Date|Note/Changes|
 * ~Fast charging has not been fully optimized~
 * ~Video codecs for game streaming have not been fully optimized~
 * ~The new Retroid Launcher has not been fully optimized~
+
+<details>
+<summary>1.0.0.51 Change Log</summary> 
+<br>
+
+* Fixed the intermittent screen freeze issue that occurred when plugging and unplugging the DisplayPort (DP) during gaming sessions.
+* Resolved the connectivity issue with portable displays, where powering both the display and the device simultaneously would sometimes cause sporadic disconnections followed by automatic reconnections.
+* Added support for Qualcomm APTX Bluetooth audio codec, resolving the issue where certain Bluetooth headphones had no sound when connected.
+* Fixed the issue where the device buttons would become unresponsive after reconnecting a Bluetooth controller, disconnecting it, and then putting the device into standby, causing the buttons to fail to work upon waking the system.
+* Addressed the issue where Netflix-related apps and games could not be launched, preventing proper execution.
+* Fixed the bug that prevented the WiFi login screen from appearing after connecting to an external network.
+* Improved the volume linearity for a more consistent and accurate volume adjustment.
+* Added the option to adjust the vibration intensity, allowing users to customize the strength of vibration feedback.
+* Fixed the access permission issue with Obtainium where selected apps disappeared after first boot.
+
+</details>
