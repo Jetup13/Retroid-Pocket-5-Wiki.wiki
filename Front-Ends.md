@@ -7,6 +7,7 @@ Frontend|Price|Notes|
 [AOSP Launcher](https://github.com/Jetup13/Retroid-Pocket-2-Plus-FAQ/wiki/Retroid-Pocket-2-Plus-Android#aosp-launcher)|Free|Pre-Installed|
 [ARC Browser](https://play.google.com/store/apps/details?id=net.floatingpoint.android.arcturus)|$7.49|
 [Beacon Game Launcher](https://play.google.com/store/apps/details?id=com.radikal.gamelauncher)|$2.99|
+[Console Launcher](https://github.com/likeich/console-launcher)|Free / In-App Purchases|
 [CrossLauncher](https://github.com/EmiyaSyahriel/CrossLauncher)|Free|
 [Daijishō](https://play.google.com/store/apps/details?id=com.magneticchen.daijishou)|Free|
 [Dig](https://play.google.com/store/apps/details?id=com.digdroid.alman.dig)|Free / In-App Purchases|
