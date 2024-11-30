@@ -23,21 +23,27 @@ Item|Note|
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
+[AngelTests](https://weloyus.itch.io/angel-tests-gozaru)|🟩|🟥|
 [Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
+[Aqua Cat](https://rexwang.itch.io/aqua-cat)|🟩|🟥|
 [Arx Fatalis (ArxLibertatis)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#arx-fatalis-arxlibertatis)|🟩|🟧|
 [Ash Echoes Global](https://play.google.com/store/apps/details?id=com.emagroups.ash)|🟩|🟥|
 [Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩|🟩|
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
+[Baelz Jump](https://lcapps.itch.io/baelz-jump)|🟩|🟩|
 [Bleach - Brave Souls](https://play.google.com/store/apps/details?id=com.klab.bleach)|🟩|🟥|
 [Brawlhalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩|🟩|
 [Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥|🟥|
+[BURNING TENSHI](https://sylverdev.itch.io/burning-tenshi)|🟩|🟥|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
 [DEAD EYES](https://play.google.com/store/apps/details?id=com.loadcomplete.deadeyes)|🟩|🟥|Has support for left stick
 [Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟩|🟥|
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|🟩|
 [Devil May Cry - Peak of Combat](https://play.google.com/store/apps/details?id=com.nebulajoy.act.dmcpoc)|🟩|🟧|
 [Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟩|🟩|
+[DOOG](https://david-wu-softdev.itch.io/doog-hololive-fangame)|🟩|🟥|
+[Escape! BAU BAU!](https://ninhydro.itch.io/escape-bau-bau-hololive-fangame)|🟩|🟩|
 [EvoCreo - Pocket Monster Game](https://play.google.com/store/apps/details?id=ilmfinity.evocreo.main.android)|🟩|🟥|
 [Final Fantasy III (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIII_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IV (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIV_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
@@ -47,9 +53,12 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
+[HaachamaWare](https://centdemeern1.itch.io/haachamaware)|🟩|🟥|
+[HoloLife](https://studiosmyles.itch.io/hololife)|🟩|🟧|
 [Honkai: Star Rail](https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea)|🟩|🟩|`Phone Menu > Settings > Others > Switch Control Mode > Controller Mode`. Cannot be changed until you have loaded in.</br> Set `L2/R2 Mode: Analog` to use Ults with LT. </br>* credit to [biomagnet](https://github.com/biomagnet)|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
+[Kanata Shooter](https://lcapps.itch.io/kanata-shooter)|🟩|🟩|
 [Legend of Neverland, The](https://play.google.com/store/apps/details?id=com.arkgames.ggplay.tlonglobal)|🟩|🟥|
 [Legend of Zelda, The - Ocarina of Time (Ship of Harkinian)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#the-legend-of-zelda---ocarina-of-time-ship-of-harkinian)|🟩|🟩|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
