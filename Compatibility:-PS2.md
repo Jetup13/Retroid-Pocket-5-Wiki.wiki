@@ -28,15 +28,17 @@ Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
+Crash Nitro Kart|🇺🇸|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
+Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|
 Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
-Dynasty Warriors 5|🇺🇸|🟩|
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
+Dynasty Warriors 5|🇺🇸|🟩|
 Everygrace|🇺🇸|🟩|
 God of War|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/God%20of%20War%20(USA).md)
-Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
+Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
 Half-Life|🇺🇸|🟩|
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
@@ -47,10 +49,10 @@ MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (
 Need for Speed - Underground|🇺🇸|🟩|
 Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ratchet%20%26%20Clank%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).md)/[Video](https://www.youtube.com/watch?v=pzWcUUmaraE)
 Ridge Racer V|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ridge%20Racer%20V%20(USA).md)/[Video](https://youtu.be/zPGrMhw89g0)
+SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Soulcalibur II|🇺🇸|🟩|
-SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Tekken Tag Tournament|🇺🇸|🟩|
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
