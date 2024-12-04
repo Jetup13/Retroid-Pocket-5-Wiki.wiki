@@ -44,7 +44,7 @@ Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the 
 Half-Life|🇺🇸|🟩|
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
 Kessen|🇺🇸|🟩|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
-Killzone|🇺🇸|🟩|`Advanced Settings > Enable Fastmen > Disable`
+Killzone|🇺🇸|🟩|`Advanced Settings > Enable Fastmen > Disable` to prevent crashing
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|`Use Software Video Backend`/[Video](https://www.youtube.com/watch?v=XQXTN7ijtqs)
 Kuon|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
