@@ -34,7 +34,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Baelz Jump](https://lcapps.itch.io/baelz-jump)|🟩|🟩|
 [Bleach - Brave Souls](https://play.google.com/store/apps/details?id=com.klab.bleach)|🟩|🟥|
 [Brawlhalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩|🟩|
-[Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥|🟥|
+[Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥|🟥|Launches into a black screen
 [BURNING TENSHI](https://sylverdev.itch.io/burning-tenshi)|🟩|🟥|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
 [DEAD EYES](https://play.google.com/store/apps/details?id=com.loadcomplete.deadeyes)|🟩|🟥|Has support for left stick
