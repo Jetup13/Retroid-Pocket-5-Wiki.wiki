@@ -75,7 +75,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|`Settings > Button Position > Controller Buttons > Enable Controller Mode > PS5 Buttons`. L2/R2 Mode must be set to Digital or Both
 [RPG Asdivine Hearts](https://play.google.com/store/apps/details?id=kemco.execreate.asdivinehearts)|🟩|🟥|
 [Reverse: 1999](https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999)|🟩|🟥|
-[Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟩|🟩|Game lose's audio when an ad appears
+[Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟦|🟩|Game lose's audio when an ad appears
 [Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
 [Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩| 🟩|</br>* credit to [biomagnet](https://github.com/biomagnet)|
