@@ -46,6 +46,8 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [EDOPro](https://projectignis.github.io/download.html)|🟩|🟥|
 [Escape! BAU BAU!](https://ninhydro.itch.io/escape-bau-bau-hololive-fangame)|🟩|🟩|
 [EvoCreo - Pocket Monster Game](https://play.google.com/store/apps/details?id=ilmfinity.evocreo.main.android)|🟩|🟥|
+[Evoland](https://play.google.com/store/apps/details?id=air.com.shirogames.evoland12)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Evoland 2](https://play.google.com/store/apps/details?id=com.playdigious.evoland2)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Final Fantasy III (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIII_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IV (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIV_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
@@ -80,6 +82,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Star Wars - Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) * credit to [biomagnet](https://github.com/biomagnet)
 [Star Wars - Knights of the Old Republic II](https://play.google.com/store/apps/details?id=com.aspyr.swkotorii)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) * credit to [biomagnet](https://github.com/biomagnet)
 [Sword of Convallaria](https://play.google.com/store/apps/details?id=com.xd.ssrpgen)|🟩|🟩|
+[Titan Quest: Ultimate Edition](https://play.google.com/store/apps/details?id=com.hg.titanquestultimate)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
