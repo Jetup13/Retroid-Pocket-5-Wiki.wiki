@@ -40,7 +40,9 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [DEAD EYES](https://play.google.com/store/apps/details?id=com.loadcomplete.deadeyes)|🟩|🟥|Has support for left stick
 [Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟩|🟥|
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|🟩|
+[Descenders](https://play.google.com/store/apps/details?id=com.noodlecake.descenders)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Devil May Cry - Peak of Combat](https://play.google.com/store/apps/details?id=com.nebulajoy.act.dmcpoc)|🟩|🟧|
+[Diablo Immortal](https://play.google.com/store/apps/details?id=com.blizzard.diablo.immortal)|🟦|🟧|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟩|🟩|
 [DOOG](https://david-wu-softdev.itch.io/doog-hololive-fangame)|🟩|🟥|
 [EDOPro](https://projectignis.github.io/download.html)|🟩|🟥|
@@ -55,6 +57,9 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Final Fantasy VII](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVII)|🟩|🟩| * credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Grand Theft Auto III - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gta3.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Grand Theft Auto: San Andreas - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtasa.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Grand Theft Auto: Vice City - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [HaachamaWare](https://centdemeern1.itch.io/haachamaware)|🟩|🟥|
 [HoloLife](https://studiosmyles.itch.io/hololife)|🟩|🟧|
@@ -68,7 +73,9 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟩|🟥|
 [Marathon Trilogy (AlephOne)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#marathon-trilogy-alpha-one)|🟩|🟩|
 [Max Payne](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|🟩|
+[Meadowfell](https://play.google.com/store/apps/details?id=com.protopop.meadowfell)|🟦|🟩|
 [Neodori Forever](https://play.google.com/store/apps/details?id=com.crescentmoongames.neodori)|🟩|🟩|
+[Nimian Legends: Vandgels](https://play.google.com/store/apps/details?id=com.protopop.vandgels)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Nuclear Throne Mobile](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#nuclear-throne-mobile)|🟩|🟩|`Settings > Controls > Gamepad > On`
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
 [Osu!](https://github.com/ppy/osu/releases)|🟩|🟧|
@@ -84,6 +91,8 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Sword of Convallaria](https://play.google.com/store/apps/details?id=com.xd.ssrpgen)|🟩|🟩|
 [Titan Quest: Ultimate Edition](https://play.google.com/store/apps/details?id=com.hg.titanquestultimate)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
+[Torchlight: Infinite](https://play.google.com/store/apps/details?id=com.xd.TLglobal&hl=en)|🟦|🟧|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Wilderless](https://play.google.com/store/apps/details?id=com.Protopop.Wilderless)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
 [Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
