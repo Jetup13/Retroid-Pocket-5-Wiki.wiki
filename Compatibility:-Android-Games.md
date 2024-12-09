@@ -28,28 +28,28 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Aqua Cat](https://rexwang.itch.io/aqua-cat)|🟩|🟥|
 [Arx Fatalis (ArxLibertatis)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#arx-fatalis-arxlibertatis)|🟩|🟧|
 [Ash Echoes Global](https://play.google.com/store/apps/details?id=com.emagroups.ash)|🟩|🟥|
+[BURNING TENSHI](https://sylverdev.itch.io/burning-tenshi)|🟩|🟥|
 [Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩|🟩|
+[Baelz Jump](https://lcapps.itch.io/baelz-jump)|🟩|🟩|
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|
-[Baelz Jump](https://lcapps.itch.io/baelz-jump)|🟩|🟩|
 [Bleach - Brave Souls](https://play.google.com/store/apps/details?id=com.klab.bleach)|🟩|🟥|
 [Brawlhalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩|🟩|
 [Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟥|🟥|Launches into a black screen
-[BURNING TENSHI](https://sylverdev.itch.io/burning-tenshi)|🟩|🟥|
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
 [DEAD EYES](https://play.google.com/store/apps/details?id=com.loadcomplete.deadeyes)|🟩|🟥|Has support for left stick
+[DOOG](https://david-wu-softdev.itch.io/doog-hololive-fangame)|🟩|🟥|
 [Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟩|🟥|
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|🟩|
 [Descenders](https://play.google.com/store/apps/details?id=com.noodlecake.descenders)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Devil May Cry - Peak of Combat](https://play.google.com/store/apps/details?id=com.nebulajoy.act.dmcpoc)|🟩|🟧|
 [Diablo Immortal](https://play.google.com/store/apps/details?id=com.blizzard.diablo.immortal)|🟦|🟧|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟩|🟩|
-[DOOG](https://david-wu-softdev.itch.io/doog-hololive-fangame)|🟩|🟥|
 [EDOPro](https://projectignis.github.io/download.html)|🟩|🟥|
 [Escape! BAU BAU!](https://ninhydro.itch.io/escape-bau-bau-hololive-fangame)|🟩|🟩|
 [EvoCreo - Pocket Monster Game](https://play.google.com/store/apps/details?id=ilmfinity.evocreo.main.android)|🟩|🟥|
-[Evoland](https://play.google.com/store/apps/details?id=air.com.shirogames.evoland12)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Evoland 2](https://play.google.com/store/apps/details?id=com.playdigious.evoland2)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Evoland](https://play.google.com/store/apps/details?id=air.com.shirogames.evoland12)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Final Fantasy III (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIII_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IV (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIV_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
@@ -57,10 +57,10 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Final Fantasy VII](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVII)|🟩|🟩| * credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Grand Theft Auto III - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gta3.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Grand Theft Auto: San Andreas - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtasa.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Grand Theft Auto: Vice City - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
-[GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [HaachamaWare](https://centdemeern1.itch.io/haachamaware)|🟩|🟥|
 [HoloLife](https://studiosmyles.itch.io/hololife)|🟩|🟧|
 [Honkai: Star Rail](https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea)|🟩|🟩|`Phone Menu > Settings > Others > Switch Control Mode > Controller Mode`. Cannot be changed until you have loaded in.</br> Set `L2/R2 Mode: Analog` to use Ults with LT. </br>* credit to [biomagnet](https://github.com/biomagnet)|
@@ -85,15 +85,15 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟦|🟩|Game lose's audio when an ad appears
 [Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
-[Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩| 🟩|</br>* credit to [biomagnet](https://github.com/biomagnet)|
-[Star Wars - Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) * credit to [biomagnet](https://github.com/biomagnet)
 [Star Wars - Knights of the Old Republic II](https://play.google.com/store/apps/details?id=com.aspyr.swkotorii)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) * credit to [biomagnet](https://github.com/biomagnet)
+[Star Wars - Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) * credit to [biomagnet](https://github.com/biomagnet)
+[Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩| 🟩|</br>* credit to [biomagnet](https://github.com/biomagnet)|
 [Sword of Convallaria](https://play.google.com/store/apps/details?id=com.xd.ssrpgen)|🟩|🟩|
 [Titan Quest: Ultimate Edition](https://play.google.com/store/apps/details?id=com.hg.titanquestultimate)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
 [Torchlight: Infinite](https://play.google.com/store/apps/details?id=com.xd.TLglobal&hl=en)|🟦|🟧|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
-[Wilderless](https://play.google.com/store/apps/details?id=com.Protopop.Wilderless)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
+[Wilderless](https://play.google.com/store/apps/details?id=com.Protopop.Wilderless)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
 [Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
 
