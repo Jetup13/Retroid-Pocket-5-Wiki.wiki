@@ -8,7 +8,7 @@ Item|Note|
 🟦|Playable with minor FPS dips, graphical errors, or has issues launching.
 🟧|Playable with consistent FPS dips & graphical errors. Some might not find it an enjoyable experience
 🟥|Not playable or enjoyable experience
-🟪|Flagged by Google as unsupported. Use [AuroraStore](https://github.com/Jetup13/Retroid-Pocket-4-Plus-Wiki/wiki/Useful-Programs#aurorastore) to download
+🟪|Flagged by Google as unsupported. Use [AuroraStore](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Useful-Programs#aurorastore) to download
 
 > Controller
 
