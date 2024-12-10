@@ -22,6 +22,7 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
+[Airoheart](https://play.google.com/store/apps/details?id=com.soedesco.airoheart)|🟩|🟧|* credit to [CYPH3RsD0M41N]
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
 [AngelTests](https://weloyus.itch.io/angel-tests-gozaru)|🟩|🟥|
 [Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
@@ -50,6 +51,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [EvoCreo - Pocket Monster Game](https://play.google.com/store/apps/details?id=ilmfinity.evocreo.main.android)|🟩|🟥|
 [Evoland 2](https://play.google.com/store/apps/details?id=com.playdigious.evoland2)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Evoland](https://play.google.com/store/apps/details?id=air.com.shirogames.evoland12)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Exiled Kingdoms Full](https://play.google.com/store/apps/details?id=net.fdgames.ek.androidfull)|🟩|🟧|For Custom Mapping: `Settings > Controller Setup`. Certain buttons may not be mapped and custom mappings may reset to default values on exit.* credit to [CYPH3RsD0M41N]
 [Final Fantasy III (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIII_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IV (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIV_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
@@ -57,6 +59,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Final Fantasy VII](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVII)|🟩|🟩| * credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[Gangstar Vegas](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM)|🟩|🟧|For Custom Mapping: `Settings > Controls > Controller > Right Arrow`. Mapping buttons is quite a nuisance, and takes time for them to properly register. Also, most buttons cannot be mapped and mappings may reset on exit.* credit to [CYPH3RsD0M41N]
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Grand Theft Auto III - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gta3.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Grand Theft Auto: San Andreas - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtasa.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
