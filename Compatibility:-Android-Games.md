@@ -22,7 +22,7 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
-[Airoheart](https://play.google.com/store/apps/details?id=com.soedesco.airoheart)|🟩|🟧|* credit to [CYPH3RsD0M41N]
+[Airoheart](https://play.google.com/store/apps/details?id=com.soedesco.airoheart)|🟩|🟧|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
 [AngelTests](https://weloyus.itch.io/angel-tests-gozaru)|🟩|🟥|
 [Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
@@ -60,7 +60,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Gangstar New Orleans](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftOLHM)|🟦|🟥|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
-[Gangstar Vegas](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM)|🟩|🟧|For Custom Mapping: `Settings > Controls > Controller > Right Arrow`. Mapping buttons is quite a nuisance, and takes time for them to properly register. Also, most buttons cannot be mapped and mappings may reset on exit.* credit to [CYPH3RsD0M41N]
+[Gangstar Vegas](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM)|🟩|🟧|For Custom Mapping: `Settings > Controls > Controller > Right Arrow`. Mapping buttons is quite a nuisance, and takes time for them to properly register. Also, most buttons cannot be mapped and mappings may reset on exit.* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Grand Theft Auto III - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gta3.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Grand Theft Auto: San Andreas - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtasa.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
