@@ -70,6 +70,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
 [Kanata Shooter](https://lcapps.itch.io/kanata-shooter)|🟩|🟩|
+[Infinity NIkki](https://play.google.com/store/apps/details?id=com.infoldgames.infinitynikkien)|🟦🟪|🟩| For Controller Support: `Settings > Controls > Controller` * credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Legend of Neverland, The](https://play.google.com/store/apps/details?id=com.arkgames.ggplay.tlonglobal)|🟩|🟥|
 [Legend of Zelda, The - Ocarina of Time (Ship of Harkinian)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#the-legend-of-zelda---ocarina-of-time-ship-of-harkinian)|🟩|🟩|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
