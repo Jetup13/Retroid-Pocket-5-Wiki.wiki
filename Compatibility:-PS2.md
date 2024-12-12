@@ -26,6 +26,7 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
@@ -47,20 +48,27 @@ Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Kessen|🇺🇸|🟩|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
 Killzone|🇺🇸|🟩|`Advanced Settings > Enable Fastmen > Disable` to prevent crashing
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|`Use Software Video Backend`/[Video](https://www.youtube.com/watch?v=XQXTN7ijtqs)
+King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
+Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Note](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
+Mortal Kombat - Armagedon (Premium Edition)|🇺🇸|🟩|
 MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` and `Use OpenGL Video Backend`. Start of race can drop a few frames but more than playable
 Need for Speed - Underground|🇺🇸|🟩|
 Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ratchet%20%26%20Clank%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).md)/[Video](https://www.youtube.com/watch?v=pzWcUUmaraE)
+Red Dead Revolver|🇺🇸|🟩|`Use OpenGL Video Backend`
 Ridge Racer V|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ridge%20Racer%20V%20(USA).md)/[Video](https://youtu.be/zPGrMhw89g0)
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Soulcalibur II|🇺🇸|🟩|
+Street Fighter EX3|🇺🇸|🟩|
 Taiko no Tatsujin - Waku Waku Anime Matsuri|🇯🇵|🟩|
+Tekken 4|🇺🇸|🟩|
 Tekken Tag Tournament|🇺🇸|🟩|
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
+Winback - Cover Operations|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 
 # Linux
