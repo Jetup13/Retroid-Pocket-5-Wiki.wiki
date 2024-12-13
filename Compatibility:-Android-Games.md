@@ -52,7 +52,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [EvoCreo - Pocket Monster Game](https://play.google.com/store/apps/details?id=ilmfinity.evocreo.main.android)|🟩|🟥|
 [Evoland 2](https://play.google.com/store/apps/details?id=com.playdigious.evoland2)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Evoland](https://play.google.com/store/apps/details?id=air.com.shirogames.evoland12)|🟩|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
-[Exiled Kingdoms Full](https://play.google.com/store/apps/details?id=net.fdgames.ek.androidfull)|🟩|🟧|For Custom Mapping: `Settings > Controller Setup`. Certain buttons may not be mapped and custom mappings may reset to default values on exit.* credit to [CYPH3RsD0M41N]
+[Exiled Kingdoms Full](https://play.google.com/store/apps/details?id=net.fdgames.ek.androidfull)|🟩|🟧|For Custom Mapping: `Settings > Controller Setup`. Certain buttons may not be mapped and custom mappings may reset to default values on exit. * credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Final Fantasy III (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIII_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IV (3D Remake)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIV_GP)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy IX](https://play.google.com/store/apps/details?id=com.square_enix.FFIXww.android_googleplay)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
@@ -90,6 +90,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Reverse: 1999](https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999)|🟩|🟥|
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟦|🟩|Game lose's audio when an ad appears
 [Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
+[Solo Leveling: Arise](https://play.google.com/store/apps/details?id=com.netmarble.sololv)|🟦|🟩| `For Controller Support: Settings > Controls > Gamepad` * credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
 [Star Wars - Knights of the Old Republic II](https://play.google.com/store/apps/details?id=com.aspyr.swkotorii)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) * credit to [biomagnet](https://github.com/biomagnet)
 [Star Wars - Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) * credit to [biomagnet](https://github.com/biomagnet)
