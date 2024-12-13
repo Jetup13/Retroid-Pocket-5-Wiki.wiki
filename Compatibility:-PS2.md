@@ -26,7 +26,6 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
-Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
@@ -70,8 +69,8 @@ Tekken 4|🇺🇸|🟩|
 Tekken Tag Tournament|🇺🇸|🟩|
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
-Winback - Cover Operations|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
+Winback - Cover Operations|🇺🇸|🟩|
 
 # Linux
 
