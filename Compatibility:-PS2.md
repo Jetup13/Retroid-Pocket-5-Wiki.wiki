@@ -31,6 +31,7 @@ Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Crash Nitro Kart|🇺🇸|🟩|
+Devil May Cry|🇺🇸|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
 Dog of Bay|🇯🇵|🟩
@@ -39,10 +40,13 @@ Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appe
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
 Dynasty Warriors 5|🇺🇸|🟩|
 Everygrace|🇺🇸|🟩|
+FIFA Street|🇺🇸|🟩|
 God of War|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/God%20of%20War%20(USA).md)
 Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
+Grand Theft Auto III|🇺🇸|🟩|
 Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
+Grand Theft Auto - Vice City|🇺🇸|🟩|
 Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
 Half-Life|🇺🇸|🟩|
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
@@ -53,6 +57,7 @@ King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
 Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Note](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
+Midnight Club 3 - DUB Edition Remix|🇺🇸|🟩|
 Mortal Kombat - Armagedon (Premium Edition)|🇺🇸|🟩|
 MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` and `Use OpenGL Video Backend`. Start of race can drop a few frames but more than playable
 Need for Speed - Underground|🇺🇸|🟩|
