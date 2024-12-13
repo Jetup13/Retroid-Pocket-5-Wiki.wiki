@@ -23,9 +23,9 @@ Item|Note|
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
 [Airoheart](https://play.google.com/store/apps/details?id=com.soedesco.airoheart)|🟩|🟧|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
-[Animal Crossing: Pocket Camp Complete](https://play.google.com/store/apps/details?id=com.nintendo.zasa)|🟩|🟥|Vertical-only game. * credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
 [AngelTests](https://weloyus.itch.io/angel-tests-gozaru)|🟩|🟥|
+[Animal Crossing: Pocket Camp Complete](https://play.google.com/store/apps/details?id=com.nintendo.zasa)|🟩|🟥|Vertical-only game. * credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
 [Aqua Cat](https://rexwang.itch.io/aqua-cat)|🟩|🟥|
 [Arx Fatalis (ArxLibertatis)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#arx-fatalis-arxlibertatis)|🟩|🟧|
@@ -60,9 +60,9 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Final Fantasy VII](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFVII)|🟩|🟩| * credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy VI](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR6)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
 [Final Fantasy V](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFPR5)|🟩|🟩|* credit to [biomagnet](https://github.com/biomagnet)
+[GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Gangstar New Orleans](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftOLHM)|🟦|🟥|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Gangstar Vegas](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM)|🟩|🟧|For Custom Mapping: `Settings > Controls > Controller > Right Arrow`. Mapping buttons is quite a nuisance, and takes time for them to properly register. Also, most buttons cannot be mapped and mappings may reset on exit.* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
-[GRIS](https://play.google.com/store/apps/details?id=com.devolver.grispaid)|🟩|🟩|
 [Grand Theft Auto III - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gta3.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Grand Theft Auto: San Andreas - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtasa.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Grand Theft Auto: Vice City - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc.de)|🟦|🟩|* credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
@@ -71,8 +71,8 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Honkai: Star Rail](https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea)|🟩|🟩|`Phone Menu > Settings > Others > Switch Control Mode > Controller Mode`. Cannot be changed until you have loaded in.</br> Set `L2/R2 Mode: Analog` to use Ults with LT. </br>* credit to [biomagnet](https://github.com/biomagnet)|
 [Hyper Light Drifter - S.E.](https://play.google.com/store/apps/details?id=com.abylight.HyperLightDrifter)|🟩|🟩|
 [ICEY](https://play.google.com/store/apps/details?id=com.fantablade.icey)|🟩|🟧|
-[Kanata Shooter](https://lcapps.itch.io/kanata-shooter)|🟩|🟩|
 [Infinity NIkki](https://play.google.com/store/apps/details?id=com.infoldgames.infinitynikkien)|🟦🟪|🟩| For Controller Support: `Settings > Controls > Controller` * credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Kanata Shooter](https://lcapps.itch.io/kanata-shooter)|🟩|🟩|
 [Legend of Neverland, The](https://play.google.com/store/apps/details?id=com.arkgames.ggplay.tlonglobal)|🟩|🟥|
 [Legend of Zelda, The - Ocarina of Time (Ship of Harkinian)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#the-legend-of-zelda---ocarina-of-time-ship-of-harkinian)|🟩|🟩|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
