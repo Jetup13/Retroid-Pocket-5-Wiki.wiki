@@ -33,6 +33,8 @@ Burnout 3 - Takedown|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Crash Nitro Kart|🇺🇸|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
+Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
+Dog of Bay|🇯🇵|🟩
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|
 Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
