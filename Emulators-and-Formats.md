@@ -28,9 +28,8 @@ Category|Information
 :-------|:----------
 Libretro Cores| MESS
 Standalone Emulators| Mame4Droid2024
-Forma|.cmd, .zip
+Format|.cmd, .zip
 Require BIOS|apple2.zip, apple2p.zip, apple2e.zip, apple2ee.zip, apple2c.zip, apple2cp.zip, apple2gs.zip
-
 
 ## Arcade
 Category|Information
