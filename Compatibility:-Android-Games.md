@@ -28,6 +28,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|
 [Animal Crossing: Pocket Camp Complete](https://play.google.com/store/apps/details?id=com.nintendo.zasa)|🟩|🟥|Vertical-only game. * credit to [CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
 [Aqua Cat](https://rexwang.itch.io/aqua-cat)|🟩|🟥|
+[ARK - Ultimate Mobile Edition](https://play.google.com/store/apps/details?id=com.studiowildcard.arkuse)|🟦🟪|🟧|Controller support only works in-game
 [Arx Fatalis (ArxLibertatis)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#arx-fatalis-arxlibertatis)|🟩|🟧|
 [Ash Echoes Global](https://play.google.com/store/apps/details?id=com.emagroups.ash)|🟩|🟥|
 [BURNING TENSHI](https://sylverdev.itch.io/burning-tenshi)|🟩|🟥|
