@@ -44,7 +44,7 @@ Required BIOS|bubsys.zip, cchip.zip, channelf.zip, coleco.zip, decocass.zip, fds
 ## Arduboy
 Category|Information
 :-------|:----------
-Libretro Cores| arduous
+Libretro Cores| arduous, ardens
 Format|.hex|
 
 ## Atari 2600
@@ -71,12 +71,14 @@ Required BIOS| 7800 BIOS (U).rom
 Category|Information
 :-------|:----------
 Libretro Cores| Virtual Jaguar
+Standalone| IrataJaguar, MAME4droid 2024
 Format|.j64, .jag, .rom, .abs, .cof, .bin, .prg|
 
 ## Atari Lynx
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle Lynx, Handy
+Standalone| Lynx.emu
 Format|.7z, .lnx, .zip
 Required BIOS| lynxboot.img
 
@@ -115,6 +117,7 @@ Format|.ch8, .sc8, .xo8|
 Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, Gearcoleco
+Standalone| MSX.emu, ColEm
 Format|.rom, .ri, .mx1, .mx2, .col, .dsk, .cas, .sg, .sc, .m3u, .zip, .7z
 BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| coleco.rom, [blueMSX](http://bluemsx.msxblue.com/download.html)
@@ -206,6 +209,7 @@ Required BIOS| sl31253.bin, sl31254.bin, sl90025.bin
 Category|Information
 :-------|:----------
 Libretro Cores| FCEUmm, Mesen, Nestopia UE
+Standalone| NES.emu, iNES, Nesoid
 Format|.fds, .zip, .7z
 Required BIOS| disksys.rom
 
@@ -213,18 +217,21 @@ Required BIOS| disksys.rom
 Category|Information
 :-------|:----------
 Libretro Cores| VecX
+Standalone| MAME4droid 2024
 Format|.vec, .zip, .7z
 
 ## Handheld Electronic
 Category|Information
 :-------|:----------
-Libretro Cores| GW
-Format|.mgw|
+Libretro Cores| GW, MESS
+Standalone| MAME4droid 2024
+Format|.mgw, .zip, .7z
 
 ## Java ME
 Category|Information
 :-------|:----------
 Libretro Cores| SquirrelJME
+Standalone| J2ME Loader, JL-Mod
 Format|.jar, .sqc, .jam, .jad, .kjx
 Required BIOS| squirreljme.sqc
 
@@ -251,6 +258,7 @@ Required BIOS| MacII.ROM
 Category|Information
 :-------|:----------
 Libretro Cores| O2EM
+Standalone| MAME4droid 2024
 Format|.bin
 Required BIOS| o2rom.bin, c52.bin, g7400.bin, jopac.bin
 
@@ -258,6 +266,7 @@ Required BIOS| o2rom.bin, c52.bin, g7400.bin, jopac.bin
 Category|Information
 :-------|:----------
 Libretro Cores| FreeIntv
+Standalone| MAME4droid 2024
 Format|.bin, .int, .zip, .7z
 Required BIOS| exec.bin, grom.bin
 
@@ -265,12 +274,14 @@ Required BIOS| exec.bin, grom.bin
 Category|Information
 :-------|:----------
 Libretro Cores| SameDuck
+Standalone| MAME4droid 2024
 Format|.bin, .zip, .7z|
 
 ## MSX
 Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, fMSX
+Standalone| MSX.emu
 Format|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z
 BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
@@ -279,6 +290,7 @@ Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 Category|Information
 :-------|:----------
 Libretro Cores| blueMSX, fMSX
+Standalone| fMSX, MSX.emu
 Format|.cas, .dsk, .mx1, .mx2, .rom, .zip, .7z
 BIOS Folder Name|`RetroArch\system\Databases\*`, `RetroArch\system\Machines\*`
 Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
@@ -287,7 +299,7 @@ Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle PCE Fast, Beetle SuperGrafx, PceEmu
-Format|.pce, .chd, .zip, .7z|
+Format|.pce, .zip, .7z|
 
 ## NEC PC Engine CD
 Category|Information
@@ -322,7 +334,7 @@ Required BIOS| pcfx.rom
 ## Nintendo 3DS
 Category|Information
 :-------|:----------
-|Standalone Emulators| Citra, Citra Enhanced, Citra MMJ
+Standalone Emulators| Citra, Citra Enhanced, Citra MMJ, Lemonade, Lime3DS, Mandarine, Panda3DS
 Format|.3ds, .3dsx|
 
 ## Nintendo 64
@@ -336,15 +348,15 @@ Format|.z64, .n64, .v64, .zip|
 Category|Information
 :-------|:----------
 Libretro Cores| DeSmuME, DeSmuME 2015, melonDS, melondDS DS
-Standalone Emulators| Drastic, DeeS, melonDS, noods
+Standalone Emulators| Drastic, DeeS, melonDS, melonDS-Nightly, noods
 Format|.nds, .zip
 Required BIOS|_**Required for MelonDS or DeSmuME:**_ nds_bios_arm7.bin, nds_bios_arm9.bin, bios7.bin, bios9.bin|
 
 ## Nintendo DSi
 Category|Information
 :-------|:----------
-Libretro Cores| melonDS 
-Standalone Emulators| melonDS
+Libretro Cores| melonDS, melondDS DS
+Standalone Emulators| melonDS, melonDS-Nightly
 Format|.dsi, .nds, .zip
 Required BIOS|bios7.bin, bios9.bin, firmware.bin, nand.bin, dsi_bios7.bin, dsi_bios9.bin, dsi_firmware.bin, dsi_nand.bin|
 
@@ -352,6 +364,7 @@ Required BIOS|bios7.bin, bios9.bin, firmware.bin, nand.bin, dsi_bios7.bin, dsi_b
 Category|Information
 :-------|:----------
 Libretro Cores| FCEUmm, Messen, Nestopia UE, QuickNES
+Standalone| NES.emu, iNES, Nesoid
 Format|.nes, .zip, .7z|
 
 ## Nintendo GameBoy Advance
@@ -397,7 +410,6 @@ Standalone Emulators| Snes9x EX+
 Format|.bs, .bsx, .smc, .sfc, .zip, .7z
 Required BIOS|BS-X.bin
 
-
 ## Nintendo SNES
 Category|Information
 :-------|:----------
@@ -416,6 +428,7 @@ Required BIOS|prod.keys, title.keys
 Category|Information
 :-------|:----------
 Libretro Cores| Beetle VB
+Standalone| Virtual Virtual Boy
 Format|.vb, .vboy, .zip, .7z|
 
 ## Nintendo Wii
@@ -428,7 +441,7 @@ Format|.iso, .rvz, .nkit|
 Category|Information
 :-------|:----------
 Standalone Emulators|Cemu
-Format|.elf, .iso, .rpx, .wua, .wud, .wuhb, .wux
+Format|.rpx, .wua, .wux
 
 ## Oberon RISC Emulator
 Category|Information
@@ -439,7 +452,7 @@ Format|.dsk|
 ## Palm OS
 Category|Information
 :-------|:----------
-Libretro Cores| Mu
+Libretro Cores| Mu, O2EM
 Format|.prc, .pqa, .img, .pdb
 Required BIOS| palmos41-en-m515.rom
 
@@ -447,6 +460,7 @@ Required BIOS| palmos41-en-m515.rom
 Category|Information
 :-------|:----------
 Libretro Cores| SAME CDi
+Standalone|MAME4droid 2024
 Format|.chd, .iso
 BIOS Folder Name|`RetroArch\system\same_cdi\bios\`
 Required BIOS| cdimono1.zip, cdimono2.zip, cdibios.zip
@@ -455,7 +469,7 @@ Required BIOS| cdimono1.zip, cdimono2.zip, cdibios.zip
 Category|Information
 :-------|:----------
 Libretro Cores|  Retro8, Fake-08
-Standalone Emulators| P8 Player
+Standalone Emulators| P8 Player, Infinity
 Format|.png, .p8
 
 ## RPG Maker 2000/2003
@@ -513,7 +527,8 @@ Required BIOS|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
 ## Sega Game Gear
 Category|Information
 :-------|:----------
-Libretro Cores| Gearsystem, Genesis Plus GX
+Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX-Wide, Gearsystem, SMS Plus GX, PicoDrive
+Standalone| Pizza Boy SC, MasterGear
 Format|.gg, .bin, .zip, .7z
 Optional BIOS| bios.gg
 
@@ -522,12 +537,14 @@ Category|Information
 :-------|:----------
 Libretro Cores| Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
 Format|.md, .68k, .mdx, .sgd, .smd, .gen, .bin, .zip, .7z
+ES-DE Fodler (Japan)|megadrivejp
 Optional BIOS| bios_MD.bin
 
 ## Sega Master System
 Category|Information
 :-------|:----------
 Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
+Standalone| Pizza Boy SC, MasterGear, MD.emu
 Format|.7z, .bin, .sms, .zip
 Optional BIOS| bios_E.sms, bios_U.sms, bios_J.sms
 
@@ -569,7 +586,7 @@ Required BIOS| [blueMSX](http://bluemsx.msxblue.com/download.html)
 Category|Information
 :-------|:----------
 Libretro Cores| VeMUlator
-Format|.vms, .bin|
+Format|.vms, .bin
 
 ## Sharp X1
 Category|Information
@@ -591,7 +608,7 @@ Required BIOS| iplrom.dat, cgrom.dat, iplrom30.dat, iplromco.dat, iplromxv.dat
 Category|Information
 :-------|:----------
 Libretro Cores| EightyOne
-Format|.p, .tzx, .zip|
+Format|.p, .tzx, .zip
 
 ## Sinclair ZX Spectrum
 Category|Information
