@@ -26,6 +26,8 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+ATV - Offroad Fury|🇺🇸|🟩|
+Artic Thunder|🇺🇸|🟧|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
@@ -49,6 +51,7 @@ Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Grand Theft Auto - Vice City|🇺🇸|🟩|
 Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
 Half-Life|🇺🇸|🟩|
+Inuyasha - Feudal Combat|🇺🇸|🟦|Shadows on some levels slightly broken
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
 Kessen|🇺🇸|🟩|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
 Killzone|🇺🇸|🟩|`Advanced Settings > Enable Fastmen > Disable` to prevent crashing
@@ -60,10 +63,13 @@ Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Note](https://github.com/Jetup13/R
 Midnight Club 3 - DUB Edition Remix|🇺🇸|🟩|
 Mortal Kombat - Armagedon (Premium Edition)|🇺🇸|🟩|
 MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` and `Use OpenGL Video Backend`. Start of race can drop a few frames but more than playable
+NBA Street Vol. 2|🇺🇸|🟩|`Use OpenGL Video Backend`
 Need for Speed - Underground|🇺🇸|🟩|
+OutRun 2006 - Coast 2 Coast|🇺🇸|🟧|`Graphic Settings > Hardware Download Mode > Disable Readbacks` (Breaks UI elements but improves performance immensely)
 Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ratchet%20%26%20Clank%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).md)/[Video](https://www.youtube.com/watch?v=pzWcUUmaraE)
 Red Dead Revolver|🇺🇸|🟩|`Use OpenGL Video Backend`
 Ridge Racer V|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ridge%20Racer%20V%20(USA).md)/[Video](https://youtu.be/zPGrMhw89g0)
+Samurai Western|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
@@ -76,6 +82,7 @@ Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode 
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 Winback - Cover Operations|🇺🇸|🟩|
+Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there 
 
 # Linux
 
