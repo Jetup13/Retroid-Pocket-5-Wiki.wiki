@@ -70,6 +70,8 @@ Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-
 Red Dead Revolver|🇺🇸|🟩|`Use OpenGL Video Backend`
 Ridge Racer V|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ridge%20Racer%20V%20(USA).md)/[Video](https://youtu.be/zPGrMhw89g0)
 Samurai Western|🇺🇸|🟩|
+Shadow of Rome|🇪🇺|🟩|
+SSX|🇺🇸|🟦|Minor FPS drops here and there
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
