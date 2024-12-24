@@ -26,29 +26,32 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
-ATV - Offroad Fury|🇺🇸|🟩|
 Artic Thunder|🇺🇸|🟧|
+ATV Offroad Fury|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Crash Nitro Kart|🇺🇸|🟩|
-Devil May Cry|🇺🇸|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
+Devil May Cry|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
 Dog of Bay|🇯🇵|🟩
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|
 Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
 Dynasty Warriors 5|🇺🇸|🟩|
+Enter the Matrix|🇺🇸|🟩|
 Everygrace|🇺🇸|🟩|
 FIFA Street|🇺🇸|🟩|
+Getaway, The - Black Monday|🇺🇸|🟦|[Note](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Getaway%2C%20The%20-%20Black%20Monday%20(USA)%20(En%2CFr%2C%2CEs).md)
 God of War|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/God%20of%20War%20(USA).md)
+Gran Turismo 2000|🇯🇵|🟩|
 Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
-Grand Theft Auto III|🇺🇸|🟩|
 Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Grand Theft Auto - Vice City|🇺🇸|🟩|
+Grand Theft Auto III|🇺🇸|🟩|
 Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
 Half-Life|🇺🇸|🟩|
 Inuyasha - Feudal Combat|🇺🇸|🟦|Shadows on some levels slightly broken
@@ -69,22 +72,23 @@ OutRun 2006 - Coast 2 Coast|🇺🇸|🟧|`Graphic Settings > Hardware Download 
 Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ratchet%20%26%20Clank%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).md)/[Video](https://www.youtube.com/watch?v=pzWcUUmaraE)
 Red Dead Revolver|🇺🇸|🟩|`Use OpenGL Video Backend`
 Ridge Racer V|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ridge%20Racer%20V%20(USA).md)/[Video](https://youtu.be/zPGrMhw89g0)
+Saint Seiya - The Hades|🇪🇺|🟩|
 Samurai Western|🇺🇸|🟩|
-Shadow of Rome|🇪🇺|🟩|
-SSX|🇺🇸|🟦|Minor FPS drops here and there
-SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
+Shadow of Rome|🇪🇺|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Soulcalibur II|🇺🇸|🟩|
+SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
+SSX|🇺🇸|🟦|Minor FPS drops here and there
 Street Fighter EX3|🇺🇸|🟩|
 Taiko no Tatsujin - Waku Waku Anime Matsuri|🇯🇵|🟩|
 Tekken 4|🇺🇸|🟩|
 Tekken Tag Tournament|🇺🇸|🟩|
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
-WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 Winback - Cover Operations|🇺🇸|🟩|
-Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there 
+WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
+Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
 
 # Linux
 
