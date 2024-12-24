@@ -84,6 +84,7 @@ Street Fighter EX3|🇺🇸|🟩|
 Taiko no Tatsujin - Waku Waku Anime Matsuri|🇯🇵|🟩|
 Tekken 4|🇺🇸|🟩|
 Tekken Tag Tournament|🇺🇸|🟩|
+Tokyo Xtreme Racer Zero|🇺🇸|🟩|
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Winback - Cover Operations|🇺🇸|🟩|
