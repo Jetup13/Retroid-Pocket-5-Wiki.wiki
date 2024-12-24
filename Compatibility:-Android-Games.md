@@ -76,6 +76,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Infinity NIkki](https://play.google.com/store/apps/details?id=com.infoldgames.infinitynikkien)|🟦🟪|🟩| For Controller Support: `Settings > Controls > Controller` |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Kanata Shooter](https://lcapps.itch.io/kanata-shooter)|🟩|🟩|
 [Legend of Neverland, The](https://play.google.com/store/apps/details?id=com.arkgames.ggplay.tlonglobal)|🟩|🟥|
+[Legend of the Skyfish 2](https://play.google.com/store/apps/details?id=br.com.mothergaia.skyfish2)|🟩|🟩|To fix the broken trigger controls: `Swipe down to access the Quick Settings & Change L2/R2 mode to "Analog."`|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Legend of Zelda, The - Ocarina of Time (Ship of Harkinian)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#the-legend-of-zelda---ocarina-of-time-ship-of-harkinian)|🟩|🟩|
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟩|🟥|
@@ -90,6 +91,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|`Settings > Button Position > Controller Buttons > Enable Controller Mode > PS5 Buttons`. L2/R2 Mode must be set to Digital or Both
 [RPG Asdivine Hearts](https://play.google.com/store/apps/details?id=kemco.execreate.asdivinehearts)|🟩|🟥|
 [Reverse: 1999](https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999)|🟩|🟥|
+[Retro City Rampage DX](https://play.google.com/store/apps/details?id=com.vblank.RCRDX)|🟦|🟩|May randomly crash on initial startup, but fully playable.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟦|🟩|Game lose's audio when an ad appears
 [Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
 [Solo Leveling: Arise](https://play.google.com/store/apps/details?id=com.netmarble.sololv)|🟦|🟩| `For Controller Support: Settings > Controls > Gamepad` |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
@@ -104,6 +106,8 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
 [Wilderless](https://play.google.com/store/apps/details?id=com.Protopop.Wilderless)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
+[Zenonia 4](https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global)|🟩|🟥|Face buttons, when pressed, will make the screen flash orange for some reason. The only controls that work are the directional buttons.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Zenonia 5](https://play.google.com/store/apps/details?id=com.gamevil.zenonia5.global)|🟩|🟥||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
 
 # Submit Entry
