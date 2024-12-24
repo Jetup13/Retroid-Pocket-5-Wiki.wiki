@@ -39,6 +39,7 @@ Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
 Dog of Bay|🇯🇵|🟩
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|
 Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
+Dynasty Warriors 3|🇺🇸|🟩|
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
 Dynasty Warriors 5|🇺🇸|🟩|
 Enter the Matrix|🇺🇸|🟩|
@@ -83,8 +84,10 @@ SSX|🇺🇸|🟦|Minor FPS drops here and there
 Street Fighter EX3|🇺🇸|🟩|
 Taiko no Tatsujin - Waku Waku Anime Matsuri|🇯🇵|🟩|
 Tekken 4|🇺🇸|🟩|
+Tekken 5|🇺🇸|🟩|
 Tekken Tag Tournament|🇺🇸|🟩|
 Tokyo Xtreme Racer Zero|🇺🇸|🟩|
+Tony Hawk's American Wasteland (Collector's Edition)|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Winback - Cover Operations|🇺🇸|🟩|
