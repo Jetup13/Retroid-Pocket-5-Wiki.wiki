@@ -45,7 +45,7 @@ Dynasty Warriors 5|🇺🇸|🟩|
 Enter the Matrix|🇺🇸|🟩|
 Everygrace|🇺🇸|🟩|
 FIFA Street|🇺🇸|🟩|
-Getaway, The - Black Monday|🇺🇸|🟦|[Note](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Getaway%2C%20The%20-%20Black%20Monday%20(USA)%20(En%2CFr%2C%2CEs).md)
+Getaway, The - Black Monday|🇺🇸|🟧|[Note](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Getaway%2C%20The%20-%20Black%20Monday%20(USA)%20(En%2CFr%2C%2CEs).md)
 God of War|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/God%20of%20War%20(USA).md)
 Gran Turismo 2000|🇯🇵|🟩|
 Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
