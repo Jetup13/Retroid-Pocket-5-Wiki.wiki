@@ -60,6 +60,7 @@ Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)
 Kessen|🇺🇸|🟩|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
 Killzone|🇺🇸|🟩|`Advanced Settings > Enable Fastmen > Disable` to prevent crashing
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|`Use Software Video Backend`/[Video](https://www.youtube.com/watch?v=XQXTN7ijtqs)
+King of Fighters 2006, The|🇺🇸|🟩|
 King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
@@ -78,6 +79,7 @@ Samurai Western|🇺🇸|🟩|
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
 Shadow of Rome|🇪🇺|🟩|
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
+Soul Eater - Battle Resonance|🇺🇸|🇯🇵|
 Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 SSX|🇺🇸|🟦|Minor FPS drops here and there
@@ -91,6 +93,7 @@ Tony Hawk's American Wasteland (Collector's Edition)|🇺🇸|🟩|`System Setti
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Winback - Cover Operations|🇺🇸|🟩|
+WRC Rally Evolved|🇪🇺|🟩|`Advanced Settings > Manual Hardware Fixes enabled & Skip Draw End 1` to fix fog
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
 
