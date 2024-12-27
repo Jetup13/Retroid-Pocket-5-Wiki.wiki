@@ -29,6 +29,7 @@ Game|Region|Playable|Fixes/Notes
 Artic Thunder|🇺🇸|🟧|
 ATV Offroad Fury|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
+Beyond Good & Evil|🇺🇸|🟥|`Graphics Settings > Hardware Download Mode > Disable Readbacks`. FPS is all over the place and as many graphical issues 
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
@@ -67,8 +68,13 @@ Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
 Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Note](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
 Midnight Club 3 - DUB Edition Remix|🇺🇸|🟩|
 Mortal Kombat - Armagedon (Premium Edition)|🇺🇸|🟩|
+Motion Gravure Series - Kitagawa Tomomi|🇯🇵|🟩|
+Motion Gravure Series - Megumi|🇯🇵|🟩|
+Motion Gravure Series - Mori Hiroko|🇯🇵|🟩|
+Motion Gravure Series - Nemoto Harumi|🇯🇵|🟩|
 MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` and `Use OpenGL Video Backend`. Start of race can drop a few frames but more than playable
 NBA Street Vol. 2|🇺🇸|🟩|`Use OpenGL Video Backend`
+Need for Speed - Undercover|🇺🇸|🟥|
 Need for Speed - Underground|🇺🇸|🟩|
 OutRun 2006 - Coast 2 Coast|🇺🇸|🟧|`Graphic Settings > Hardware Download Mode > Disable Readbacks` (Breaks UI elements but improves performance immensely)
 Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ratchet%20%26%20Clank%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).md)/[Video](https://www.youtube.com/watch?v=pzWcUUmaraE)
