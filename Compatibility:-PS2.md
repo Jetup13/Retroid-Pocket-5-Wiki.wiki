@@ -34,10 +34,11 @@ Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Crash Nitro Kart|🇺🇸|🟩|
+Dancing Stage MegaMix|🇪🇺|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
 Devil May Cry|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
-Dog of Bay|🇯🇵|🟩
+Dog of Bay|🇯🇵|🟩|
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|
 Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
 Dynasty Warriors 3|🇺🇸|🟩|
@@ -96,8 +97,10 @@ Tekken 5|🇺🇸|🟩|
 Tekken Tag Tournament|🇺🇸|🟩|
 Tokyo Xtreme Racer Zero|🇺🇸|🟩|
 Tony Hawk's American Wasteland (Collector's Edition)|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
+Tony Hawk's Pro Skater 3|🇺🇸|🟩|
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
+Tony Hawk's Underground|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Winback - Cover Operations|🇺🇸|🟩|
 WRC Rally Evolved|🇪🇺|🟩|`Advanced Settings > Manual Hardware Fixes enabled & Skip Draw End 1` to fix fog
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
