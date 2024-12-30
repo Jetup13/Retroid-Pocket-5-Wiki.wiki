@@ -29,12 +29,14 @@ Game|Region|Playable|Fixes/Notes
 Artic Thunder|🇺🇸|🟧|
 ATV Offroad Fury|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
-Beyond Good & Evil|🇺🇸|🟥|`Graphics Settings > Hardware Download Mode > Disable Readbacks`. FPS is all over the place and as many graphical issues 
+Beyond Good & Evil|🇺🇸|🟥|`Graphics Settings > Hardware Download Mode > Disable Readbacks`. FPS is all over the place and as many graphical issues
+BMX XXX|🇺🇸|🟦|Has pop up on some objects but I'm unsure if that's the game or emulation 
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Crash Nitro Kart|🇺🇸|🟩|
 Dancing Stage MegaMix|🇪🇺|🟩|
+Dave Mirra Freestyle BMX 2|🇺🇸|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
 Devil May Cry|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
@@ -57,6 +59,7 @@ Grand Theft Auto - Vice City|🇺🇸|🟩|
 Grand Theft Auto III|🇺🇸|🟩|
 Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
 Half-Life|🇺🇸|🟩|
+Hot Shots Golf FORE!|🇺🇸|🟥|`Use Software Video Background`
 Inuyasha - Feudal Combat|🇺🇸|🟦|Shadows on some levels slightly broken
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
 Kessen|🇺🇸|🟩|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
