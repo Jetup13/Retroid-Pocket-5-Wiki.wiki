@@ -62,6 +62,7 @@ Half-Life|🇺🇸|🟩|
 Hot Shots Golf FORE!|🇺🇸|🟥|`Use Software Video Background`
 Inuyasha - Feudal Combat|🇺🇸|🟦|Shadows on some levels slightly broken
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
+Juiced|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Juiced%20(USA).md)
 Kessen|🇺🇸|🟩|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
 Killzone|🇺🇸|🟩|`Advanced Settings > Enable Fastmen > Disable` to prevent crashing
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|`Use Software Video Backend`/[Video](https://www.youtube.com/watch?v=XQXTN7ijtqs)
@@ -104,10 +105,12 @@ Tony Hawk's Pro Skater 3|🇺🇸|🟩|
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Underground|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
+True Crime - Streets of LA|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/True%20Crime%20-%20Streets%20of%20LA%20(USA).md)
 Winback - Cover Operations|🇺🇸|🟩|
 WRC Rally Evolved|🇪🇺|🟩|`Advanced Settings > Manual Hardware Fixes enabled & Skip Draw End 1` to fix fog
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
+X-Men Legends|🇺🇸|🟦|`Use OpenGL Video Backend`
 
 # Linux
 
