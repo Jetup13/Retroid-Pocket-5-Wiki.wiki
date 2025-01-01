@@ -52,6 +52,7 @@ Everygrace|🇺🇸|🟩|
 FIFA Street|🇺🇸|🟩|
 Getaway, The - Black Monday|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Getaway%2C%20The%20-%20Black%20Monday%20(USA)%20(En%2CFr%2C%2CEs).md)
 God of War|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/God%20of%20War%20(USA).md)
+Gradius V|🇯🇵|🟩|
 Gran Turismo 2000|🇯🇵|🟩|
 Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
@@ -59,6 +60,7 @@ Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Grand Theft Auto - Vice City|🇺🇸|🟩|
 Grand Theft Auto III|🇺🇸|🟩|
 Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
+Guitar Hero|🇺🇸|🟩|
 Half-Life|🇺🇸|🟩|
 Hot Shots Golf FORE!|🇺🇸|🟥|`Use Software Video Background`
 Inuyasha - Feudal Combat|🇺🇸|🟦|Shadows on some levels slightly broken
@@ -84,8 +86,11 @@ NBA Street Vol. 2|🇺🇸|🟩|`Use OpenGL Video Backend`
 Need for Speed - Undercover|🇺🇸|🟥|
 Need for Speed - Underground|🇺🇸|🟩|
 OutRun 2006 - Coast 2 Coast|🇺🇸|🟧|`Graphic Settings > Hardware Download Mode > Disable Readbacks` (Breaks UI elements but improves performance immensely)
+Pop`n Music 14 Fever!|🇯🇵|🟥|Softlocks due to a EE recompiler issue 
+Psi-Ops - The Mindgate Conspiracy|🇺🇸|🟦|
 Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ratchet%20%26%20Clank%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).md)/[Video](https://www.youtube.com/watch?v=pzWcUUmaraE)
 Red Dead Revolver|🇺🇸|🟩|`Use OpenGL Video Backend`
+Resident Evil - Survivor 2 - Code - Veronica|🇪🇺|🟩|
 Ridge Racer V|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ridge%20Racer%20V%20(USA).md)/[Video](https://youtu.be/zPGrMhw89g0)
 Rygar - The Legendary Adventure|🇺🇸|🟩|
 Saint Seiya - The Hades|🇪🇺|🟩|
