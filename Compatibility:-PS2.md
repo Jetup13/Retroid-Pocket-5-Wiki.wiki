@@ -31,6 +31,7 @@ Artic Thunder|🇺🇸|🟧|
 ATV Offroad Fury|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
 Beyond Good & Evil|🇺🇸|🟥|`Graphics Settings > Hardware Download Mode > Disable Readbacks`. FPS is all over the place and as many graphical issues
+Blood Will Tell - Tezuka Osamu's Dororo|🇺🇸|🟦|
 BMX XXX|🇺🇸|🟦|Has pop up on some objects but I'm unsure if that's the game or emulation 
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
