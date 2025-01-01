@@ -59,14 +59,16 @@ Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deter
 Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
 Grand Theft Auto - Vice City|🇺🇸|🟩|
 Grand Theft Auto III|🇺🇸|🟩|
-Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
 Guitar Hero|🇺🇸|🟩|
+Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
 Half-Life|🇺🇸|🟩|
 Hot Shots Golf FORE!|🇺🇸|🟥|`Use Software Video Background`
+Incredible Hulk, The - Ultimate Destruction|🇺🇸|🟩|`Use OpenGL Video Backend`
 Inuyasha - Feudal Combat|🇺🇸|🟦|Shadows on some levels slightly broken
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
 Juiced|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Juiced%20(USA).md)
-Kessen|🇺🇸|🟩|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
+Katamari Damacy|🇺🇸|🟩|
+Kessen|🇺🇸|🟦|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
 Killzone|🇺🇸|🟩|`Advanced Settings > Enable Fastmen > Disable` to prevent crashing
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|`Use Software Video Backend`/[Video](https://www.youtube.com/watch?v=XQXTN7ijtqs)
 King of Fighters 2006, The|🇺🇸|🟩|
@@ -74,6 +76,7 @@ King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
 L.A. Rush|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
+Melty Blood - Actress Again|🇯🇵|🟩|
 Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
 Midnight Club 3 - DUB Edition Remix|🇺🇸|🟩|
 Mortal Kombat - Armagedon (Premium Edition)|🇺🇸|🟩|
