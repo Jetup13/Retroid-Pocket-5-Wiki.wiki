@@ -26,6 +26,7 @@ Item|Note|
 
 Game|Region|Playable|Fixes/Notes
 :---|:----:|:------:|:----------
+007 - From Russia with Love|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/007%20-%20From%20Russia%20with%20Love%20(USA).md)
 Artic Thunder|🇺🇸|🟧|
 ATV Offroad Fury|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
@@ -69,8 +70,9 @@ King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|`Use Software Video B
 King of Fighters 2006, The|🇺🇸|🟩|
 King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
+L.A. Rush|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
-Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Note](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
+Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
 Midnight Club 3 - DUB Edition Remix|🇺🇸|🟩|
 Mortal Kombat - Armagedon (Premium Edition)|🇺🇸|🟩|
 Motion Gravure Series - Kitagawa Tomomi|🇯🇵|🟩|
@@ -85,6 +87,7 @@ OutRun 2006 - Coast 2 Coast|🇺🇸|🟧|`Graphic Settings > Hardware Download 
 Ratchet & Clank|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ratchet%20%26%20Clank%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).md)/[Video](https://www.youtube.com/watch?v=pzWcUUmaraE)
 Red Dead Revolver|🇺🇸|🟩|`Use OpenGL Video Backend`
 Ridge Racer V|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ridge%20Racer%20V%20(USA).md)/[Video](https://youtu.be/zPGrMhw89g0)
+Rygar - The Legendary Adventure|🇺🇸|🟩|
 Saint Seiya - The Hades|🇪🇺|🟩|
 Samurai Western|🇺🇸|🟩|
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
@@ -95,6 +98,7 @@ Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 SSX|🇺🇸|🟦|Minor FPS drops here and there
 Street Fighter EX3|🇺🇸|🟩|
+Super Dragon Ball Z|🇺🇸|🟩|
 Taiko no Tatsujin - Waku Waku Anime Matsuri|🇯🇵|🟩|
 Tekken 4|🇺🇸|🟩|
 Tekken 5|🇺🇸|🟩|
@@ -109,8 +113,8 @@ True Crime - Streets of LA|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retr
 Winback - Cover Operations|🇺🇸|🟩|
 WRC Rally Evolved|🇪🇺|🟩|`Advanced Settings > Manual Hardware Fixes enabled & Skip Draw End 1` to fix fog
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
-Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
 X-Men Legends|🇺🇸|🟦|`Use OpenGL Video Backend`
+Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
 
 # Linux
 
