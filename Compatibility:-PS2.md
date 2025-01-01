@@ -109,6 +109,7 @@ Tony Hawk's Pro Skater 3|🇺🇸|🟩|
 Tony Hawk's Pro Skater 4|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Underground|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
+Total Overdose - A Gunslinger's Tale in Mexico|🇺🇸|🟦|
 True Crime - Streets of LA|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/True%20Crime%20-%20Streets%20of%20LA%20(USA).md)
 Winback - Cover Operations|🇺🇸|🟩|
 WRC Rally Evolved|🇪🇺|🟩|`Advanced Settings > Manual Hardware Fixes enabled & Skip Draw End 1` to fix fog
@@ -116,6 +117,23 @@ WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 X-Men Legends|🇺🇸|🟦|`Use OpenGL Video Backend`
 Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
 
-# Linux
+# Submit Entry
 
-* Under construction
+* Submit to [issues](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/issues)
+* Please follow the settings/guidelines from the [glossary](#glossary)
+* Please explain changes made _**exactly**_ as found
+* Please use this format:
+
+> [PS2]Game Name
+
+```
+Game|Region|Playable|Fixes/Notes
+:---|:----:|:------:|:----------
+Game Name|🇺🇸🇪🇺🇯🇵|🟩🟦🟧🟥|Fixes/changes/notes
+
+* If fixes/changes/notes can't be explained in one short sentence please add a extra table
+
+Settings|Note
+:-------|:---
+Where to find setting|What it does
+```
