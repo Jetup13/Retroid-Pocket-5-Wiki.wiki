@@ -23,6 +23,7 @@ Item|Note|
 Game Name|Playable|Controller Support|Fixes/Notes|Tester
 :--------|:------:|:-----------------:|:----------|:----
 [Airoheart](https://play.google.com/store/apps/details?id=com.soedesco.airoheart)|🟩|🟧||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Albion Online](https://play.google.com/store/apps/details?id=com.albiononline)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
 [AngelTests](https://weloyus.itch.io/angel-tests-gozaru)|🟩|🟥|
 [Animal Crossing: Pocket Camp Complete](https://play.google.com/store/apps/details?id=com.nintendo.zasa)|🟩|🟥|Vertical-only game. |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
