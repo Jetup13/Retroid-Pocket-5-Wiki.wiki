@@ -77,6 +77,7 @@ King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
 L.A. Rush|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
+Medal of Honor - Frontline|🇺🇸|🟦|Starts off slow during opening scene but is playable after
 Melty Blood - Actress Again|🇯🇵|🟩|
 Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
 Midnight Club 3 - DUB Edition Remix|🇺🇸|🟩|
@@ -101,7 +102,9 @@ Saint Seiya - The Hades|🇪🇺|🟩|
 Samurai Western|🇺🇸|🟩|
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
 Shadow of Rome|🇪🇺|🟩|
+Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen|🇯🇵|🟩|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
+Simpsons, The - Road Rage|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Soul Eater - Battle Resonance|🇺🇸|🇯🇵|
 Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
@@ -112,6 +115,7 @@ Taiko no Tatsujin - Waku Waku Anime Matsuri|🇯🇵|🟩|
 Tekken 4|🇺🇸|🟩|
 Tekken 5|🇺🇸|🟩|
 Tekken Tag Tournament|🇺🇸|🟩|
+Tiger Woods PGA Tour 2004|🇺🇸|🟦|
 Tokyo Xtreme Racer Zero|🇺🇸|🟩|
 Tony Hawk's American Wasteland (Collector's Edition)|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Tony Hawk's Pro Skater 3|🇺🇸|🟩|
@@ -120,6 +124,7 @@ Tony Hawk's Project 8|🇺🇸|🟩|`System Settings > Affinity Control Mode > P
 Tony Hawk's Underground|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
 Total Overdose - A Gunslinger's Tale in Mexico|🇺🇸|🟦|
 True Crime - Streets of LA|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/True%20Crime%20-%20Streets%20of%20LA%20(USA).md)
+Ultimate Spider-Man|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ultimate%20Spider-Man%20(USA).md)
 Winback - Cover Operations|🇺🇸|🟩|
 WRC Rally Evolved|🇪🇺|🟩|`Advanced Settings > Manual Hardware Fixes enabled & Skip Draw End 1` to fix fog
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
