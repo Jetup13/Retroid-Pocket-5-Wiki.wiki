@@ -46,6 +46,8 @@ Dog of Bay|🇯🇵|🟩|
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|
 Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
 Dynasty Warriors 3|🇺🇸|🟩|
+Dynasty Warriors 4 - Xtreme Legends|🇺🇸|🟩|
+Dynasty Warriors 4|🇺🇸|🟩|
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
 Dynasty Warriors 5|🇺🇸|🟩|
 Enter the Matrix|🇺🇸|🟩|
@@ -58,6 +60,7 @@ Gran Turismo 2000|🇯🇵|🟩|
 Gran Turismo 3 - A-Spec|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Gran Turismo 4|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Seems fine but needs heavy testing to be certain)
 Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
+Grand Theft Auto - San Andreas|🇺🇸|🟩|
 Grand Theft Auto - Vice City|🇺🇸|🟩|
 Grand Theft Auto III|🇺🇸|🟩|
 Guitar Hero|🇺🇸|🟩|
