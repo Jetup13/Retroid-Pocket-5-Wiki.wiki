@@ -29,12 +29,15 @@ Game|Region|Playable|Fixes/Notes
 007 - From Russia with Love|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/007%20-%20From%20Russia%20with%20Love%20(USA).md)
 Artic Thunder|🇺🇸|🟧|
 ATV Offroad Fury|🇺🇸|🟩|
+Baldur's Gate - Dark Alliance|🇺🇸|🟩|
 Battlefield 2 - Modern Combat|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Battlefield%202%20-%20Modern%20Combat%20(USA).md)
 Beyond Good & Evil|🇺🇸|🟥|`Graphics Settings > Hardware Download Mode > Disable Readbacks`. FPS is all over the place and as many graphical issues
 Blood Will Tell - Tezuka Osamu's Dororo|🇺🇸|🟦|
 BMX XXX|🇺🇸|🟦|Has pop up on some objects but I'm unsure if that's the game or emulation 
 Bully|🇺🇸|🟩|FPS dips here and there but that could very well be the game
 Burnout 3 - Takedown|🇺🇸|🟩|
+Burnout Dominator|🇺🇸|🟩|
+Burnout Revenge|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Crash Nitro Kart|🇺🇸|🟩|
 Dancing Stage MegaMix|🇪🇺|🟩|
@@ -79,6 +82,7 @@ King of Fighters 2006, The|🇺🇸|🟩|
 King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
 L.A. Rush|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
+Marvel vs. Capcom 2|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
 Medal of Honor - Frontline|🇺🇸|🟦|Starts off slow during opening scene but is playable after
 Melty Blood - Actress Again|🇯🇵|🟩|
@@ -108,6 +112,7 @@ Shadow of Rome|🇪🇺|🟩|
 Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen|🇯🇵|🟩|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Simpsons, The - Road Rage|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
+Siren|🇺🇸|🟩|
 Soul Eater - Battle Resonance|🇺🇸|🇯🇵|
 Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
@@ -128,6 +133,7 @@ Tony Hawk's Underground|🇺🇸|🟩|`System Settings > Affinity Control Mode >
 Total Overdose - A Gunslinger's Tale in Mexico|🇺🇸|🟦|
 True Crime - Streets of LA|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/True%20Crime%20-%20Streets%20of%20LA%20(USA).md)
 Ultimate Spider-Man|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ultimate%20Spider-Man%20(USA).md)
+Valkyrie Profile 2 - Silmeria|🇺🇸|🟧|`Graphic Settings > Hardware Download Mode > Unsynchronized (Non-Deterministic)`. Has graphical issues with the first forest
 Winback - Cover Operations|🇺🇸|🟩|
 WRC Rally Evolved|🇪🇺|🟩|`Advanced Settings > Manual Hardware Fixes enabled & Skip Draw End 1` to fix fog
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
