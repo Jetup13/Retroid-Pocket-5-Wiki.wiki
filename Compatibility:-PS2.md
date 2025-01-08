@@ -97,6 +97,7 @@ MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (
 NBA Street Vol. 2|🇺🇸|🟩|`Use OpenGL Video Backend`
 Need for Speed - Undercover|🇺🇸|🟥|
 Need for Speed - Underground|🇺🇸|🟩|
+NHL 09|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/NHL%2009%20(USA)%20(v2.00).md)
 OutRun 2006 - Coast 2 Coast|🇺🇸|🟧|`Graphic Settings > Hardware Download Mode > Disable Readbacks` (Breaks UI elements but improves performance immensely)
 Pop`n Music 14 Fever!|🇯🇵|🟥|Softlocks due to a EE recompiler issue 
 Psi-Ops - The Mindgate Conspiracy|🇺🇸|🟦|
