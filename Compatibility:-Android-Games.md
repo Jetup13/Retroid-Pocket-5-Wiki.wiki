@@ -104,6 +104,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Titan Quest: Ultimate Edition](https://play.google.com/store/apps/details?id=com.hg.titanquestultimate)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
 [Torchlight: Infinite](https://play.google.com/store/apps/details?id=com.xd.TLglobal&hl=en)|🟦|🟧||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Trials of Mana](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.tom)|🟥|🟥| Touch controls only; Cannot be side-loaded through AuroraStore and will result in a `Verification Failed` message on startup blocking the game from downloading the rest of the its data.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
 [Wilderless](https://play.google.com/store/apps/details?id=com.Protopop.Wilderless)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
