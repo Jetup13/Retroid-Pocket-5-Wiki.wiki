@@ -47,6 +47,7 @@ Devil May Cry|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
 Dog of Bay|🇯🇵|🟩|
 Dragon Ball Z - Budokai 3 (Greatest Hits)|🇺🇸|🟩|
+Dragon Ball Z - Infinite World|🇺🇸|🟩|
 Drakengard|🇺🇸|🟦|There was slowdown at the very beginning when text appears to recap story. Otherwise it was very playable. Played till verse 8
 Dynasty Warriors 3|🇺🇸|🟩|
 Dynasty Warriors 4 - Xtreme Legends|🇺🇸|🟩|
