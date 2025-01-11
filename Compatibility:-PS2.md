@@ -83,7 +83,7 @@ King of Fighters 2006, The|🇺🇸|🟩|
 King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
 L.A. Rush|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
-Marvel vs. Capcom 2|🇺🇸|🟩|
+Marvel vs. Capcom 2 - New Age of Heroes|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
 Medal of Honor - Frontline|🇺🇸|🟦|Starts off slow during opening scene but is playable after
 Melty Blood - Actress Again|🇯🇵|🟩|
