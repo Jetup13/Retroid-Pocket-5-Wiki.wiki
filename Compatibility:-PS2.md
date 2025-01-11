@@ -115,7 +115,7 @@ Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen|🇯�
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Simpsons, The - Road Rage|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Siren|🇺🇸|🟩|
-Soul Eater - Battle Resonance|🇺🇸|🇯🇵|
+Soul Eater - Battle Resonance|🇯🇵|🟩|
 Soulcalibur II|🇺🇸|🟩|
 SSX 3|🇺🇸|🟩|`Use OpenGL Video Backend`
 SSX|🇺🇸|🟦|Minor FPS drops here and there
