@@ -19,5 +19,5 @@ Item|Note|
 Game|Playable|Driver|Update|Fixes/Notes
 :---|:-------|:-----|:-----|:----------
 Fate - Extella - The Umbral Star|🟥|Mesa Turnip Driver v24.3.0 R2|1.01|White screen during gameplay
-Freedom Wars|🟦|Mesa Turnip Driver v24.3.0 R2|1.22|White border around most screens
+Freedom Wars|🟧|Mesa Turnip Driver v24.3.0 R2|1.22|`GPU > Renderer Accuracy > High` to fix white border. Text can sometimes not appear
 J-STARS Victory VS+|🟩|Mesa Turnip Driver v24.3.0 R2|1.02|
