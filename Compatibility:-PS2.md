@@ -76,7 +76,7 @@ Inuyasha - Feudal Combat|🇺🇸|🟦|Shadows on some levels slightly broken
 Jak 3|🇺🇸|🟥|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` (Not an enjoyable performance. Might need pnach file)
 Juiced|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Juiced%20(USA).md)
 Katamari Damacy|🇺🇸|🟩|
-Kessen|🇺🇸|🟦|`Advanced Settings > Manual Hardware Fixes (Enabled) > Round Sprite Offset > Half` to fix text while upscaled
+Kessen|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Kessen%20(USA).md)
 Killzone|🇺🇸|🟩|`Advanced Settings > Enable Fastmen > Disable` to prevent crashing
 King of Fighters 2002, The - Unlimited Match|🇯🇵|🟩|`Use Software Video Backend`/[Video](https://www.youtube.com/watch?v=XQXTN7ijtqs)
 King of Fighters 2006, The|🇺🇸|🟩|
@@ -89,12 +89,12 @@ Medal of Honor - Frontline|🇺🇸|🟦|Starts off slow during opening scene bu
 Melty Blood - Actress Again|🇯🇵|🟩|
 Metal Gear Solid 2 - Substance|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Metal%20Gear%20Solid%202%20-%20Substance%20(USA).md)
 Midnight Club 3 - DUB Edition Remix|🇺🇸|🟩|
-Mortal Kombat - Armagedon (Premium Edition)|🇺🇸|🟩|
+Mortal Kombat - Armageddon (Premium Edition)|🇺🇸|🟩|
 Motion Gravure Series - Kitagawa Tomomi|🇯🇵|🟩|
 Motion Gravure Series - Megumi|🇯🇵|🟩|
 Motion Gravure Series - Mori Hiroko|🇯🇵|🟩|
 Motion Gravure Series - Nemoto Harumi|🇯🇵|🟩|
-MotorStorm - Artic Edge|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)` and `Use OpenGL Video Backend`. Start of race can drop a few frames but more than playable
+MotorStorm - Artic Edge|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/MotorStorm%20-%20Arctic%20Edge%20(USA).md)
 NBA Street Vol. 2|🇺🇸|🟩|`Use OpenGL Video Backend`
 Need for Speed - Undercover|🇺🇸|🟥|
 Need for Speed - Underground|🇺🇸|🟩|
@@ -137,7 +137,7 @@ True Crime - Streets of LA|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retr
 Ultimate Spider-Man|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Ultimate%20Spider-Man%20(USA).md)
 Valkyrie Profile 2 - Silmeria|🇺🇸|🟧|`Graphic Settings > Hardware Download Mode > Unsynchronized (Non-Deterministic)`. Has graphical issues with the first forest
 Winback - Cover Operations|🇺🇸|🟩|
-WRC Rally Evolved|🇪🇺|🟩|`Advanced Settings > Manual Hardware Fixes enabled & Skip Draw End 1` to fix fog
+WRC Rally Evolved|🇪🇺|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/WRC%20-%20Rally%20Evolved%20(Europe%2C%20Australia)%20(En%2CFr%2CDe%2CEs%2CIt%2CPt%2CNo%2CFi)%20(v2.00).md)
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 X-Men Legends|🇺🇸|🟦|`Use OpenGL Video Backend`
 Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
