@@ -62,4 +62,4 @@ Startup Selection|Aggressive (Stop services on startup)
 
 Game Name|Playable|Controls|Notes/Fixes
 :--------|:-------|:---------|:----------|
-Narcissu Web Edition|🟩|🖱️|Used with [OnscripterYuri](https://github.com/iyzsong/OnscripterYuri)
+[Narcissu Web Edition](http://narcissu.insani.org/down.html)|🟩|🖱️|Used Linux build with [OnscripterYuri](https://github.com/iyzsong/OnscripterYuri)
