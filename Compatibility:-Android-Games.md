@@ -22,6 +22,7 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|Tester
 :--------|:------:|:-----------------:|:----------|:----
+[Afterplace](https://play.google.com/store/apps/details?id=com.kice.afterplace)|🟩|🟩|To change the orientation to Landscape mode: `Tap on the top-left cog on the main screen, then scroll down and select Screen Orientation > Landscape Left or Landscape Right`. Also supports custom button mapping.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Airoheart](https://play.google.com/store/apps/details?id=com.soedesco.airoheart)|🟩|🟧||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Albion Online](https://play.google.com/store/apps/details?id=com.albiononline)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
