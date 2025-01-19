@@ -102,6 +102,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Star Wars - Knights of the Old Republic II](https://play.google.com/store/apps/details?id=com.aspyr.swkotorii)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) |[biomagnet](https://github.com/biomagnet)
 [Star Wars - Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) |[biomagnet](https://github.com/biomagnet)
 [Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩|🟩||[biomagnet](https://github.com/biomagnet)
+[Streets of Rage 4](https://play.google.com/store/apps/details?id=com.playdigious.sor4)|🟩|🟩|
 [Sword of Convallaria](https://play.google.com/store/apps/details?id=com.xd.ssrpgen)|🟩|🟩|
 [Titan Quest: Ultimate Edition](https://play.google.com/store/apps/details?id=com.hg.titanquestultimate)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
