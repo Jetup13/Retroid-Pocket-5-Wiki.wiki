@@ -114,6 +114,7 @@ Shadow of Rome|🇪🇺|🟩|
 Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen|🇯🇵|🟩|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Simpsons, The - Road Rage|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
+Sims 2, The|🇺🇸|🟩|`Use OpenGL Video Backend`
 Siren|🇺🇸|🟩|
 Soul Eater - Battle Resonance|🇯🇵|🟩|
 Soulcalibur II|🇺🇸|🟩|
