@@ -85,6 +85,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Marathon Trilogy (AlephOne)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#marathon-trilogy-alpha-one)|🟩|🟩|
 [Max Payne](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|🟩|
 [Meadowfell](https://play.google.com/store/apps/details?id=com.protopop.meadowfell)|🟦|🟩|
+[Need for Speed II SE (NFSIISE)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#nfsiise-need-for-speed-ii-se)|🟩|🟧|
 [Neodori Forever](https://play.google.com/store/apps/details?id=com.crescentmoongames.neodori)|🟩|🟩|
 [Nimian Legends: Vandgels](https://play.google.com/store/apps/details?id=com.protopop.vandgels)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Nuclear Throne Mobile](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#nuclear-throne-mobile)|🟩|🟩|`Settings > Controls > Gamepad > On`
