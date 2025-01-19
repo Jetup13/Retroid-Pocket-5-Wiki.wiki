@@ -82,6 +82,37 @@ OpenMW|[Download](https://github.com/xyzz/openmw-android/releases)
 
 </details>
 
+## NFSIISE 
+
+Requirements|Notes
+:-----------|:----
+NFSIISE|[Github](https://github.com/zaps166/NFSIISE/releases)
+Need for Speed II SE (USA) (En,Es) (Rerelease)|
+
+<details>
+<summary>NFSIISE Install Steps</summary>
+
+* Install NFSIISE apk
+* Create a folder called `NFSIISE` in your internal storage
+* Copy the files from the apk zip into the `NFSIISE` folder
+* Copy the `fedata` and `gamedata` (lowercase) folders from your copy of `Need for Speed II SE (USA) (En,Es) (Rerelease)` to the `NFSIISE` folder
+* You can use a program like CDMage if using bin/cue and copy the folders from there
+
+Folder|
+:------
+NFSIISE\fedata\*
+NFSIISE\gamedata\*
+NFSIISE\nfs2se.conf
+NFSIISE\install.win
+NFSIISE\text.eng
+NFSIISE\text.fre
+NFSIISE\text.ger
+NFSIISE\text.ita
+NFSIISE\text.spa
+NFSIISE\text.swe
+
+</details>
+
 ## Nuclear Throne Mobile
 
 Requirements|Notes
