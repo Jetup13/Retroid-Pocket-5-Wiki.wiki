@@ -869,7 +869,7 @@ Some versions of Dolphin support M3U files. Official Dolphin dev build worked wh
 
 * Paths must be hardcoded
 * M3U files should use Unix line endings
-* If using external folder such as the example Setup 2 or 3, the folder must be added to Dolphin
+* If using external folder such as the example Setup 2 or 3 then the folder must be added to Dolphin
 
 Let's use `roms/gc/` as the example base folder while `roms/gcmulti/` as the example for multidisc folder
 
@@ -886,7 +886,6 @@ Storage|Path|Note
 Internal|`/storage/emulated/0/`|
 SD Card|`/storage/XXXX-XXXX/`|Replace `XXXX-XXXX` with your SD cards unique ID
 
-
 > Internal Storage example Metal Gear Solid - The Twin Snakes (USA).m3u
 ```
 /storage/emulated/0/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
@@ -897,6 +896,21 @@ SD Card|`/storage/XXXX-XXXX/`|Replace `XXXX-XXXX` with your SD cards unique ID
 ```
 /storage/3731-3730/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
 /storage/3731-3730/roms/gcmulti/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
+```
+
+* If you want to use ES-DE's [directories interpreted as files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md?ref_type=heads#directories-interpreted-as-files) the m3u file must contain the folder path w/subfolder
+* Example for GameCube with ES-DE directories interpreted as files:
+
+> ES-DE Internal Storage example Metal Gear Solid - The Twin Snakes (USA).m3u
+```
+/storage/emulated/0/roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
+/storage/emulated/0/roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
+```
+
+> ES-DE SD Card example Metal Gear Solid - The Twin Snakes (USA).m3u
+```
+/storage/3731-3730/roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u/Metal Gear Solid - The Twin Snakes (USA) (Disc 1).rvz
+/storage/3731-3730/roms/gc/Metal Gear Solid - The Twin Snakes (USA).m3u/Metal Gear Solid - The Twin Snakes (USA) (Disc 2).rvz
 ```
 </details>
 
