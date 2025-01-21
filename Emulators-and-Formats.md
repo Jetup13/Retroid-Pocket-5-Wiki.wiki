@@ -1032,20 +1032,35 @@ EarthBound (USA)-*.pcm |Music file.
 4. Place HD Pack inside `RetroArch/system/HdPacks/` folder
 5. Enable HD packs within core options (RetroArch Quick Menu > Core Options > Enable HD Packs)
 
-# ScummVM File Generator
+# ScummVM Frontend Support
 
 Download|
 :-------|
-[ScummVM File Generator](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummvmGen.py)|
-[ScummVM.dat](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-3-Plus-Wiki/main/Files/Backup/ScummVM.dat)|
-[ScummVM Daily Builds](https://buildbot.scummvm.org/#/dailybuilds)|
+[ScummVM Daijishou .dpt Files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/scummvmdpt.zip)
+[ScummVM ES-DE/RetroArch .scummvm Files](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/blob/main/Files/scummvmraesde.zip)
 
-1. Start python script
-2. Select button for frontend
-3. Select Scummvm.dat
-4. Copy files to device
-5. Install ScummVM Daily build
-6. Add game to ScummVM as normal
+1. Add the game as you normally would through ScummVM: `> ScummVM > Add Game > Select folder with ScummVM games > Go through prompts`
+2. Download one of the following zips according to your preferred frontend
+3. Each file inside the zip contains a games id (& language if used). Match it with your added games id on ScummVM
+4. If you don't know the games id: `> ScummVM > Highlight game > Game Options > ID field`
+
+Example Game|id
+:------|:------|
+Sam & Max Hit the Road (CD) (DOS)|samnmax-cd
+
+* Sam & Max Hit the Road (CD) (DOS).scummvm (ES-DE/RetroArch)
+
+```
+samnmax-cd
+```
+
+* Sam & Max Hit the Road (CD) (DOS).dpt (Daijishou)
+
+```
+# Daijishou Player Template
+[scummvm_id] samnmax-cd
+...
+```
 
 # Vita3k Frontend Support
 
