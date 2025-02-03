@@ -22,15 +22,16 @@ Item|Note|
 
 Game Name|Playable|Controller Support|Fixes/Notes|Tester
 :--------|:------:|:-----------------:|:----------|:----
+[ARK - Ultimate Mobile Edition](https://play.google.com/store/apps/details?id=com.studiowildcard.arkuse)|🟦🟪|🟧|Controller support only works in-game
 [Afterplace](https://play.google.com/store/apps/details?id=com.kice.afterplace)|🟩|🟩|To change the orientation to Landscape mode: `Tap on the top-left cog on the main screen, then scroll down and select Screen Orientation > Landscape Left or Landscape Right`. Also supports custom button mapping.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Airoheart](https://play.google.com/store/apps/details?id=com.soedesco.airoheart)|🟩|🟧||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Albion Online](https://play.google.com/store/apps/details?id=com.albiononline)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Among Us](https://play.google.com/store/apps/details?id=com.innersloth.spacemafia)|🟩|🟩|
 [AngelTests](https://weloyus.itch.io/angel-tests-gozaru)|🟩|🟥|
 [Animal Crossing: Pocket Camp Complete](https://play.google.com/store/apps/details?id=com.nintendo.zasa)|🟩|🟥|Vertical-only game. |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Anodyne](https://play.google.com/store/apps/details?id=air.Anodyne.mobile)|🟥|🟥|Sideloading the app doesn't work as it will always force-close due to unverified files.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Apple Knight](https://play.google.com/store/apps/details?id=online.limitless.appleknight.free)|🟩|🟧|
 [Aqua Cat](https://rexwang.itch.io/aqua-cat)|🟩|🟥|
-[ARK - Ultimate Mobile Edition](https://play.google.com/store/apps/details?id=com.studiowildcard.arkuse)|🟦🟪|🟧|Controller support only works in-game
 [Arx Fatalis (ArxLibertatis)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#arx-fatalis-arxlibertatis)|🟩|🟧|
 [Ash Echoes Global](https://play.google.com/store/apps/details?id=com.emagroups.ash)|🟩|🟥|
 [BURNING TENSHI](https://sylverdev.itch.io/burning-tenshi)|🟩|🟥|
@@ -78,9 +79,10 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Infinity NIkki](https://play.google.com/store/apps/details?id=com.infoldgames.infinitynikkien)|🟦🟪|🟩| For Controller Support: `Settings > Controls > Controller` |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Kanata Shooter](https://lcapps.itch.io/kanata-shooter)|🟩|🟩|
 [Legend of Neverland, The](https://play.google.com/store/apps/details?id=com.arkgames.ggplay.tlonglobal)|🟩|🟥|
-[Legend of the Skyfish 2](https://play.google.com/store/apps/details?id=br.com.mothergaia.skyfish2)|🟩|🟩|To fix the broken trigger controls: `Swipe down to access the Quick Settings & Change L2/R2 mode to "Analog."`|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Legend of Zelda, The - Ocarina of Time (Ship of Harkinian)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#the-legend-of-zelda---ocarina-of-time-ship-of-harkinian)|🟩|🟩|
+[Legend of the Skyfish 2](https://play.google.com/store/apps/details?id=br.com.mothergaia.skyfish2)|🟩|🟩|To fix the broken trigger controls: `Swipe down to access the Quick Settings & Change L2/R2 mode to "Analog."`|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Lofi Ping Pong](https://play.google.com/store/apps/details?id=com.Calvares.LoFiPingPong)|🟩|🟥|
+[Lonesome Village](https://play.google.com/store/apps/details?id=com.ogrepixel.lvillage)|🟩|🟧||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Lumino City](https://play.google.com/store/apps/details?id=air.com.noodlecake.luminocity)|🟩|🟥|
 [Marathon Trilogy (AlephOne)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#marathon-trilogy-alpha-one)|🟩|🟩|
 [Max Payne](https://play.google.com/store/apps/details?id=com.rockstar.maxpayne)|🟩|🟩|
@@ -90,15 +92,17 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Nimian Legends: Vandgels](https://play.google.com/store/apps/details?id=com.protopop.vandgels)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Nuclear Throne Mobile](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#nuclear-throne-mobile)|🟩|🟩|`Settings > Controls > Gamepad > On`
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
+[Oddworld: Munch's Oddysee](https://play.google.com/store/apps/details?id=com.oddworld.Munch)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Osu!](https://github.com/ppy/osu/releases)|🟩|🟧|
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|`Settings > Button Position > Controller Buttons > Enable Controller Mode > PS5 Buttons`. L2/R2 Mode must be set to Digital or Both
 [RPG Asdivine Hearts](https://play.google.com/store/apps/details?id=kemco.execreate.asdivinehearts)|🟩|🟥|
-[Reverse: 1999](https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999)|🟩|🟥|
 [Retro City Rampage DX](https://play.google.com/store/apps/details?id=com.vblank.RCRDX)|🟦|🟩|May randomly crash on initial startup, but fully playable.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Reverse: 1999](https://play.google.com/store/apps/details?id=com.bluepoch.m.en.reverse1999)|🟩|🟥|
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟦|🟩|Game lose's audio when an ad appears
 [Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
 [Solo Leveling: Arise](https://play.google.com/store/apps/details?id=com.netmarble.sololv)|🟦|🟩| `For Controller Support: Settings > Controls > Gamepad` |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
+[Sparklite](https://play.google.com/store/apps/details?id=com.playdigious.sparklite)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Star Wars - Knights of the Old Republic II](https://play.google.com/store/apps/details?id=com.aspyr.swkotorii)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) |[biomagnet](https://github.com/biomagnet)
 [Star Wars - Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) |[biomagnet](https://github.com/biomagnet)
 [Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩|🟩||[biomagnet](https://github.com/biomagnet)
@@ -108,12 +112,14 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
 [Torchlight: Infinite](https://play.google.com/store/apps/details?id=com.xd.TLglobal&hl=en)|🟦|🟧||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Trials of Mana](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.tom)|🟥|🟥| Touch controls only; Cannot be side-loaded through AuroraStore and will result in a `Verification Failed` message on startup blocking the game from downloading the rest of the its data.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Turnip Boy Commits Tax Evasion](https://play.google.com/store/apps/details?id=com.pid.turnipboy)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Turnip Boy Robs a Bank](https://play.google.com/store/apps/details?id=com.pid.tbrab)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
 [Wilderless](https://play.google.com/store/apps/details?id=com.Protopop.Wilderless)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
+[Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
 [Zenonia 4](https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global)|🟩|🟥|Face buttons, when pressed, will make the screen flash orange for some reason. The only controls that work are the directional buttons.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Zenonia 5](https://play.google.com/store/apps/details?id=com.gamevil.zenonia5.global)|🟩|🟥||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
-[Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
 
 # Submit Entry
 
