@@ -26,6 +26,7 @@ Version|Date|Note/Changes|
 1.0.0.31|N/A|Dev/Review Firmware|
 1.0.0.34|11/15/24|Retail Firmware|
 1.0.0.51|11/26/24|1st OTA Update|
+1.0.0.85|01/21/25|2nd OTA Update|
 
 > Current Known Issues
 
@@ -48,5 +49,21 @@ Version|Date|Note/Changes|
 * Improved the volume linearity for a more consistent and accurate volume adjustment.
 * Added the option to adjust the vibration intensity, allowing users to customize the strength of vibration feedback.
 * Fixed the access permission issue with Obtainium where selected apps disappeared after first boot.
+
+</details>
+
+<details>
+<summary>1.0.0.85 Change Log</summary> 
+<br>
+
+* Resolved the issue of fan rotation stuttering in quiet mode.
+* Addressed the issue of rapid battery drain when the battery is at 100%.
+* Resolved the issue where performance only improves when a touch event occurs.
+* Fixed the issue of the system freezing when connecting to third-party docks.
+* Addressed the issue of app crashing when tapping files received via Bluetooth in the "Connected Devices" > "Connection Preferences" section with Bluetooth turned off.
+* Resolved the issue where pressing both the power and volume down buttons in shutdown mode does not enter fastboot mode.
+* Addressed the issue where the controller does not work after being re-enabled post-reboot, when it was previously disabled.
+* Default DP resolution is set to 1080p60 when connecting to 4Kp30 TV monitors.
+* Added 4GB swap memory support.
 
 </details>
