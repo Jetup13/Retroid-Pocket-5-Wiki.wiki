@@ -70,6 +70,7 @@ Grand Theft Auto III|🇺🇸|🟩|
 Guitar Hero|🇺🇸|🟩|
 Gun|🇺🇸|🟦|Minor graphical glitches with some scenery (mountains) in the background.
 Half-Life|🇺🇸|🟩|
+Harry Potter and the Order of the Phoenix|🇺🇸|🟥|Hard device crash
 Hot Shots Golf FORE!|🇺🇸|🟥|`Use Software Video Background`
 Incredible Hulk, The - Ultimate Destruction|🇺🇸|🟩|`Use OpenGL Video Backend`
 Inuyasha - Feudal Combat|🇺🇸|🟦|Shadows on some levels slightly broken
