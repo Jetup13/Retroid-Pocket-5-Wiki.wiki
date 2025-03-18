@@ -37,6 +37,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [BURNING TENSHI](https://sylverdev.itch.io/burning-tenshi)|🟩|🟥|
 [Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩|🟩|
 [Baelz Jump](https://lcapps.itch.io/baelz-jump)|🟩|🟩|
+[Balatro](https://play.google.com/store/apps/details?id=com.playstack.balatro.android)|🟩🟪|🟩|
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|Can be installed to external storage once game is launched
 [Bleach - Brave Souls](https://play.google.com/store/apps/details?id=com.klab.bleach)|🟩|🟥|
