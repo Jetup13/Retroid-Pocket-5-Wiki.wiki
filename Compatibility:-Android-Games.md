@@ -42,7 +42,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|Can be installed to external storage once game is launched
 [Bleach - Brave Souls](https://play.google.com/store/apps/details?id=com.klab.bleach)|🟩|🟥|
 [Brawlhalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩|🟩|
-[Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
 [Crunchyroll: Blossom Tales II](https://play.google.com/store/apps/details?id=com.crunchyroll.gv.blossomtales2.game)|🟩|🟩|Requires a Crunchyroll subscription in order to be played. |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [DEAD EYES](https://play.google.com/store/apps/details?id=com.loadcomplete.deadeyes)|🟩|🟥|Has support for left stick
