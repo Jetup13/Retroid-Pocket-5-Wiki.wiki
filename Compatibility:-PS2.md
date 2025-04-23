@@ -40,6 +40,8 @@ Burnout Dominator|🇺🇸|🟩|
 Burnout Revenge|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
 Crash Nitro Kart|🇺🇸|🟩|
+Crash of the Titans|🇺🇸|🟩|
+Crash Tag Team Racing|🇺🇸|🟩|Title screen was slow but gameplay was fine
 Dancing Stage MegaMix|🇪🇺|🟩|
 Dave Mirra Freestyle BMX 2|🇺🇸|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
@@ -84,6 +86,7 @@ King of Fighters 2006, The|🇺🇸|🟩|
 King of Fighters XI, The|🇺🇸|🟩|
 Kuon|🇺🇸|🟩|
 L.A. Rush|🇺🇸|🟦|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
+Legend of Spyro, The - A New Beginning|🇺🇸|🟩|
 Marvel vs. Capcom 2 - New Age of Heroes|🇺🇸|🟩|
 Max Payne|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%`
 Medal of Honor - Frontline|🇺🇸|🟦|Starts off slow during opening scene but is playable after
