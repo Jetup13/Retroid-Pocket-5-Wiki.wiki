@@ -129,7 +129,7 @@ Super Dragon Ball Z|🇺🇸|🟩|
 Taiko no Tatsujin - Waku Waku Anime Matsuri|🇯🇵|🟩|
 Tekken 4|🇺🇸|🟩|
 Tekken 5|🇺🇸|🟩|
-Tekken Tag Tournament|🇺🇸|🟩|
+Tekken Tag Tournament|🇺🇸|🟧|Fire stage dips to 40~43 FPS
 Tiger Woods PGA Tour 2004|🇺🇸|🟦|
 Tokyo Xtreme Racer Zero|🇺🇸|🟩|
 Tony Hawk's American Wasteland (Collector's Edition)|🇺🇸|🟩|`System Settings > Affinity Control Mode > Performance Cores`
