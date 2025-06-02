@@ -116,6 +116,7 @@ Saint Seiya - The Hades|🇪🇺|🟩|
 Samurai Western|🇺🇸|🟩|
 Sega Rally Championship|🇯🇵|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Sega%20Rally%20Championship%20(Japan).md)
 Shadow of Rome|🇪🇺|🟩|
+Shounen Jump's - One Piece - Grand Battle|🇺🇸|🟩|`Use OpenGL Video Backend`
 Simple 2000 Series Vol. 80 - The OneeChamploo - The Nee-chan Tokubetsu-hen|🇯🇵|🟩|`Hardware Download Mode > Unsynchronized (Non-Deterministic)`
 Simpsons, The - Hit & Run|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
 Simpsons, The - Road Rage|🇺🇸|🟩|`System Settings > EE Cycle Rate > 180%` and `Use OpenGL Video Backend`
@@ -144,6 +145,8 @@ Ultimate Spider-Man|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Poc
 Valkyrie Profile 2 - Silmeria|🇺🇸|🟧|`Graphic Settings > Hardware Download Mode > Unsynchronized (Non-Deterministic)`. Has graphical issues with the first forest
 Winback - Cover Operations|🇺🇸|🟩|
 WRC Rally Evolved|🇪🇺|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/WRC%20-%20Rally%20Evolved%20(Europe%2C%20Australia)%20(En%2CFr%2CDe%2CEs%2CIt%2CPt%2CNo%2CFi)%20(v2.00).md)
+WRC - World Rally Championship|🇺🇸|🟥|16~44 FPS while in game
+WWE Smackdown vs. Raw 2007|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 X-Men Legends|🇺🇸|🟦|`Use OpenGL Video Backend`
 Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
