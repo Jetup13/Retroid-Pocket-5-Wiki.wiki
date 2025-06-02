@@ -27,6 +27,18 @@ Version|Date|Note/Changes|
 1.0.0.34|11/15/24|Retail Firmware|
 1.0.0.51|11/26/24|1st OTA Update|
 1.0.0.85|01/21/25|2nd OTA Update|
+1.0.0.91|02/15/25|3rd OTA Update/No longer available|
+1.0.0.104|03/05/25|4th OTA Update/No longer available|
+1.0.0.106|03/06/25|5th OTA Update/No longer available|
+
+> Manual Update
+
+Version|Link
+:------|:---
+1.0.0.106|[Google Drive](https://drive.google.com/file/d/1XcROPtebsOUQTgfwhMRY5jkBlY2HT2eH/view)
+
+* Rename the file to `update.zip` & internal storage
+* Android Settings > System > Retroid Pocket FOTA > ⋮ > Locale Update
 
 > Current Known Issues
 
@@ -35,6 +47,9 @@ Version|Date|Note/Changes|
 * ~Fast charging has not been fully optimized~
 * ~Video codecs for game streaming have not been fully optimized~
 * ~The new Retroid Launcher has not been fully optimized~
+* ~WiFi location issue~
+* ~WiFi + Dock issue~
+* Sound Quality 
 
 <details>
 <summary>1.0.0.51 Change Log</summary> 
@@ -65,5 +80,32 @@ Version|Date|Note/Changes|
 * Addressed the issue where the controller does not work after being re-enabled post-reboot, when it was previously disabled.
 * Default DP resolution is set to 1080p60 when connecting to 4Kp30 TV monitors.
 * Added 4GB swap memory support.
+
+</details>
+
+<details>
+<summary>1.0.0.91 Change Log</summary> 
+<br>
+
+* Resolved the issue of the rom files on SD card not being recognized after the previous OTA update.,
+* Fixed the issue where the screen orientation in WitchSpring was upside down.,
+* Added support for 270° screen rotation.
+
+</details>
+
+<details>
+<summary>1.0.0.104 Change Log</summary>
+
+* Fixed the issue of scripts running as root in the previous OTA.,
+* Applied an audio EQ patch to enhance speaker sound quality without introducing additional latency.,
+* Resolved the SELinux permissive mode issue.,
+* Fully addressed the interference between WiFi signals and the DP input on the Retroid official dock.
+
+</details>
+
+<details>
+<summary>1.0.0.106 Change Log</summary>
+
+* Fixed Wi-Fi disconnection issue occurring after the previous OTA update when Location Services were disabled
 
 </details>
