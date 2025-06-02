@@ -44,6 +44,7 @@ Crash of the Titans|🇺🇸|🟩|
 Crash Tag Team Racing|🇺🇸|🟩|Title screen was slow but gameplay was fine
 Dancing Stage MegaMix|🇪🇺|🟩|
 Dave Mirra Freestyle BMX 2|🇺🇸|🟩|
+Devil Kings|🇺🇸|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
 Devil May Cry|🇺🇸|🟩|
 Dirge of Cerberus - Final Fantasy VII|🇺🇸|🟥|
