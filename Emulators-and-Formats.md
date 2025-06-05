@@ -371,7 +371,7 @@ Format|.nes, .zip, .7z|
 Category|Information
 :-------|:----------
 Libretro Cores| gpSP, mGBA, VBA Next, VBA-M 
-Standalone Emulators| Pizza Boy GBA, MyBoy!
+Standalone Emulators| Pizza Boy A Basic, Pizza Boy A Pro, GBA.emu, MyBoy, SkyEmu
 Format|.gba, .zip, .7z
 Optional BIOS| gba_bios.bin
 
@@ -379,6 +379,7 @@ Optional BIOS| gba_bios.bin
 Category|Information
 :-------|:----------
 Libretro Cores| Gambatte, Gearboy, mGBA, Messen-S, TGB Dual, VBA-M
+Standalone Emulators|Pizza Boy C Basic, Pizza Boy C Pro, GBC.emu, My OldBoy!, SkyEmu
 Format|.gb, .gbc, .dmg, .zip, .7z
 Optional BIOS| gb_bios.bin, sgb_bios.bin
 
@@ -386,6 +387,7 @@ Optional BIOS| gb_bios.bin, sgb_bios.bin
 Category|Information
 :-------|:----------
 Libretro Cores| Gambatte, Gearboy, mGBA, Messen-S, TGB Dual, VBA-M
+Standalone Emulators|Pizza Boy C Basic, Pizza Boy C Pro, GBC.emu, My OldBoy!, SkyEmu
 Format|.gbc, .gb, .dmg, .zip, .7z
 Optional BIOS| gbc_bios.bin, sgb_bios.bin
 
@@ -420,7 +422,7 @@ Format|.smc, .sfc, .zip, .7z
 ## Nintendo Switch
 Category|Information
 :-------|:----------
-Standalone Emulators| Yuzu, Sudachi, Suyu, Strato, Skyline
+Standalone Emulators| Yuzu, Sudachi, Suyu, Strato, Skyline, Citron
 Format|.nro, .nso, .nca, .xci, .nsp
 Required BIOS|prod.keys, title.keys
 
@@ -536,6 +538,7 @@ Optional BIOS| bios.gg
 Category|Information
 :-------|:----------
 Libretro Cores| Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
+Standalone Emulators| Pizza Boy SC, MD.Emu
 Format|.md, .68k, .mdx, .sgd, .smd, .gen, .bin, .zip, .7z
 ES-DE Fodler (Japan)|megadrivejp
 Optional BIOS| bios_MD.bin
@@ -544,7 +547,7 @@ Optional BIOS| bios_MD.bin
 Category|Information
 :-------|:----------
 Libretro Cores| Gearsystem, Genesis Plus GX, Genesis Plus GX Wide, PicoDrive
-Standalone| Pizza Boy SC, MasterGear, MD.emu
+Standalone Emulators| Pizza Boy SC, MasterGear, MD.emu
 Format|.7z, .bin, .sms, .zip
 Optional BIOS| bios_E.sms, bios_U.sms, bios_J.sms
 
