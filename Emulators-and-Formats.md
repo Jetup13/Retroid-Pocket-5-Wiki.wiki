@@ -334,7 +334,7 @@ Required BIOS| pcfx.rom
 ## Nintendo 3DS
 Category|Information
 :-------|:----------
-Standalone Emulators| Citra, Citra Enhanced, Citra MMJ, Lemonade, Lime3DS, Mandarine, Panda3DS
+Standalone Emulators| Citra, Citra Enhanced, Citra MMJ, Lemonade, Lime3DS, Mandarine, Panda3DS, Azahar
 Format|.3ds, .3dsx|
 
 ## Nintendo 64
@@ -666,13 +666,13 @@ Required BIOS| Any 4MB PS2 bios in .bin format
 Category|Information
 :-------|:----------
 Libretro Cores| PPSSPP 
-Standalone Emulators| PPSSPP, PPSSPP-Gold
+Standalone Emulators| PPSSPP, PPSSPP-Gold, PPSSPP-Legacy
 Format|.iso, .cso, .pbp, .chd|
 
 ## Sony PlayStation Vita
 Category|Information
 :-------|:----------
-Standalone Emulators| Vita3k
+Standalone Emulators| Vita3K, Vita3K-ZX
 Format|.pkg, .zip, .vpk
 Required BIOS|PSVUPDAT.PUP, PSP2UPDAT.PUP
 
