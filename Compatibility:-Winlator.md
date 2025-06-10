@@ -71,3 +71,4 @@ This portion is for the app Gamehub
 Game Name|Playable|Controls|Notes/Fixes
 :--------|:-------:|:---------:|:----------|
 [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)|🟩|🎮|
+[Vapor Trails](https://sevencrane.itch.io/vapor-trails)|🟦|🎮|
