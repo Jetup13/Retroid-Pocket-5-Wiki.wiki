@@ -126,6 +126,14 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Zenonia 4](https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global)|🟩|🟥|Face buttons, when pressed, will make the screen flash orange for some reason. The only controls that work are the directional buttons.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Zenonia 5](https://play.google.com/store/apps/details?id=com.gamevil.zenonia5.global)|🟩|🟥||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 
+# Shizuku
+
+* Android Settings > About handheld console > Tap Build Number 7x
+* Android Settings > System > Developer options > enable Use developer options & USB debugging
+* Download [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api)
+* Follow the Shizuku setup and link with Aurora Store
+* Open Aurora Store > ⚙️ > Settings > Installation > Installation Method > Shhizuku Installer
+
 # Submit Entry
 
 * Create [GitHub issue](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/issues)
