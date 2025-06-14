@@ -9,6 +9,7 @@ Item|Note|
 🟧|Playable with consistent FPS dips & graphical errors. Some might not find it an enjoyable experience
 🟥|Not playable or enjoyable experience
 🟪|Flagged by Google as unsupported. Use [AuroraStore](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Useful-Programs#aurorastore) to download
+🟫|Requires [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api)
 
 > Controller
 
@@ -37,7 +38,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [BURNING TENSHI](https://sylverdev.itch.io/burning-tenshi)|🟩|🟥|
 [Back to Bed](https://play.google.com/store/apps/details?id=com.bedtime.backtobed)|🟩|🟩|
 [Baelz Jump](https://lcapps.itch.io/baelz-jump)|🟩|🟩|
-[Balatro](https://play.google.com/store/apps/details?id=com.playstack.balatro.android)|🟥🟪|🟩|No longer playable due to Google Play update
+[Balatro](https://play.google.com/store/apps/details?id=com.playstack.balatro.android)|🟩🟪🟫|🟩|Requires Shizuku & Aurora Store to install and play
 [Baldur's Gate - Dark Alliance](https://play.google.com/store/apps/details?id=com.interplay.baldursgate.darkalliance)|🟩|🟩|
 [Bard's Tale, The](https://play.google.com/store/apps/details?id=com.inxile.BardTale)|🟩|🟩|Can be installed to external storage once game is launched
 [Bleach - Brave Souls](https://play.google.com/store/apps/details?id=com.klab.bleach)|🟩|🟥|
@@ -139,5 +140,5 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 ```
 Game Name|Playable|Controller Support|Fixes/Notes|
 :--------|:------:|:-----------------:|:----------|
-[Name of game](Google Play, Amazon, itch.io, or GitHub link)|🟩🟦🟧🟥🟪|🟩🟧🟥|Notes, fixes, or video. Use txt document if can't be put into a sentence
+[Name of game](Google Play, Amazon, itch.io, or GitHub link)|🟩🟦🟧🟥🟪🟫|🟩🟧🟥|Notes, fixes, or video. Use txt document if can't be put into a sentence
 ```
