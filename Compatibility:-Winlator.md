@@ -63,6 +63,7 @@ Startup Selection|Aggressive (Stop services on startup)
 Game Name|Playable|Controls|Notes/Fixes
 :--------|:-------:|:---------:|:----------|
 [Narcissu Web Edition](http://narcissu.insani.org/down.html)|🟩|🖱️|Used Linux build with [OnscripterYuri](https://github.com/iyzsong/OnscripterYuri)
+[WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)|🟩|🎮|
 
 # Gamehub
 
