@@ -45,6 +45,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Brawlhalla](https://play.google.com/store/apps/details?id=air.com.ubisoft.brawl.halla.platform.fighting.action.pvp)|🟩|🟩|
 [Bully - Anniversary Edition](https://play.google.com/store/apps/details?id=com.rockstargames.bully)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [CHRONO TRIGGER (Upgrade Ver.)](https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.chrono)|🟦|🟩|`Back Button > No` will fix black screen on launch
+[Crazy Taxi Classic](https://play.google.com/store/apps/details?id=com.sega.CrazyTaxiplayhaven)|🟥|🟧|It's "playable" but B button acts as a Back button in-game
 [Crunchyroll: Blossom Tales II](https://play.google.com/store/apps/details?id=com.crunchyroll.gv.blossomtales2.game)|🟩|🟩|Requires a Crunchyroll subscription in order to be played. |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [DEAD EYES](https://play.google.com/store/apps/details?id=com.loadcomplete.deadeyes)|🟩|🟥|Has support for left stick
 [DOOG](https://david-wu-softdev.itch.io/doog-hololive-fangame)|🟩|🟥|
@@ -106,12 +107,16 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Snowboard Party - World Tour](https://play.google.com/store/apps/details?id=com.ratrodstudio.snowparty2lite)|🟦|🟩|Game lose's audio when an ad appears
 [Snowbreak: Containment Zone](https://play.google.com/store/apps/details?id=com.seasun.snowbreak.google)|🟩|🟧|
 [Solo Leveling: Arise](https://play.google.com/store/apps/details?id=com.netmarble.sololv)|🟦|🟩| `For Controller Support: Settings > Controls > Gamepad` |[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Sonic the Hedgehog Classic](https://play.google.com/store/apps/details?id=com.sega.sonic1px)|🟩|🟧|
+[Sonic the Hedgehog 2 Classic](https://play.google.com/store/apps/details?id=com.sega.sonic2.runner)|🟩|🟧|
+[Sonic CD Classic](https://play.google.com/store/apps/details?id=com.sega.soniccd.classic)|🟩|🟧|
 [Sonic Mania (RSDKv5)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#sonic-mania-rsdkv5)|🟩|🟩|
 [Sparklite](https://play.google.com/store/apps/details?id=com.playdigious.sparklite)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Star Wars - Knights of the Old Republic II](https://play.google.com/store/apps/details?id=com.aspyr.swkotorii)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) |[biomagnet](https://github.com/biomagnet)
 [Star Wars - Knights of the Old Republic](https://play.google.com/store/apps/details?id=com.aspyr.swkotor)|🟩|🟩|Compatible with [mods made for PC](https://kotor.neocities.org/modding/) |[biomagnet](https://github.com/biomagnet)
 [Stardew Valley](https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley)|🟩|🟩||[biomagnet](https://github.com/biomagnet)
 [Streets of Rage 4](https://play.google.com/store/apps/details?id=com.playdigious.sor4)|🟩|🟩|
+[Super Monkey Ball - Sakura Edition](https://play.google.com/store/apps/details?id=com.sega.monkeyball)|🟩|🟥|
 [Sword of Convallaria](https://play.google.com/store/apps/details?id=com.xd.ssrpgen)|🟩|🟩|
 [Titan Quest: Ultimate Edition](https://play.google.com/store/apps/details?id=com.hg.titanquestultimate)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Tomb Raider 1 (OpenLara)](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/wiki/Game-Ports#tomb-raider-1-openlara)|🟩|🟩|
@@ -122,6 +127,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [White Day - The School](https://play.google.com/store/apps/details?id=kr.co.sonnori.whiteday.g)|🟩|🟧|`Settings > Gamepad Mode (beta)`
 [Wilderless](https://play.google.com/store/apps/details?id=com.Protopop.Wilderless)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Wreckfest](https://play.google.com/store/apps/details?id=com.hg.wreckfest)|🟩|🟩|
+[Virtua Tennis Challenge](https://play.google.com/store/apps/details?id=com.sega.vtc)|🟩|🟧|
 [Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
 [Zenonia 4](https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global)|🟩|🟥|Face buttons, when pressed, will make the screen flash orange for some reason. The only controls that work are the directional buttons.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Zenonia 5](https://play.google.com/store/apps/details?id=com.gamevil.zenonia5.global)|🟩|🟥||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
