@@ -43,6 +43,7 @@ Crash Nitro Kart|🇺🇸|🟩|
 Crash of the Titans|🇺🇸|🟩|
 Crash Tag Team Racing|🇺🇸|🟩|Title screen was slow but gameplay was fine
 Dancing Stage MegaMix|🇪🇺|🟩|
+Dark Summit|🇺🇸|🟩|`System Settings > EE Cycle Rate > 300%`
 Dave Mirra Freestyle BMX 2|🇺🇸|🟩|
 Devil Kings|🇺🇸|🟩|
 Devil May Cry 3 - Dante's Awakening - Special Edition|🇺🇸|🟩|
