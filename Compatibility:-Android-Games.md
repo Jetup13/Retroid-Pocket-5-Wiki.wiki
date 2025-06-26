@@ -100,7 +100,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Oddworld Stranger's Wrath](https://play.google.com/store/apps/details?id=com.oddworld.Stranger)|🟩|🟩|
 [Oddworld: Munch's Oddysee](https://play.google.com/store/apps/details?id=com.oddworld.Munch)|🟩|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Osu!](https://github.com/ppy/osu/releases)|🟩|🟧|
-[Persona 5 - Phantom X, The](https://play.google.com/store/apps/details?id=com.sega.persona5.the.phantomx.en)|🟩|🟧|Controller does not work in every menu/area
+[Persona 5 - Phantom X, The](https://play.google.com/store/apps/details?id=com.sega.persona5.the.phantomx.en)|🟩|🟧|Controller does not work in every menu/area and start button acts as if you press a keyboard input
 [Potion Permit](https://play.google.com/store/apps/details?id=com.playdigious.potionpermit)|🟩|🟩||
 [Punishing - Gray Raven](https://play.google.com/store/apps/details?id=com.kurogame.gplay.punishing.grayraven.en)|🟩|🟧|`Settings > Button Position > Controller Buttons > Enable Controller Mode > PS5 Buttons`. L2/R2 Mode must be set to Digital or Both
 [RPG Asdivine Hearts](https://play.google.com/store/apps/details?id=kemco.execreate.asdivinehearts)|🟩|🟥|
