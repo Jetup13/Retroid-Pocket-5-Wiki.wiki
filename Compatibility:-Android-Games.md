@@ -16,7 +16,7 @@ Item|Note|
 Item|Note|
 :---:|:---|
 🟩|Full controller support with menu navigation
-🟧|Partial controller support (no menu navigation, requires heavy/partial touch usage)
+🟧|Partial controller support (no menu navigation, requires heavy/partial touch usage, ect)
 🟥|Touch only
 
 # Games
@@ -72,6 +72,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Gangstar New Orleans](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftOLHM)|🟦|🟥||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Gangstar Vegas](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM)|🟩|🟧|For Custom Mapping: `Settings > Controls > Controller > Right Arrow`. Mapping buttons is quite a nuisance, and takes time for them to properly register. Also, most buttons cannot be mapped and mappings may reset on exit.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Genshin Impact](https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact)|🟩|🟩|
+[Girls` Frontline 2 - Exilium](https://play.google.com/store/apps/details?id=com.haoplay.game.and.exilium)|🟩|🟥|
 [Grand Theft Auto III - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gta3.de)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Grand Theft Auto: San Andreas - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtasa.de)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Grand Theft Auto: Vice City - Definitive Edition](https://play.google.com/store/apps/details?id=com.rockstargames.gtavc.de)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
