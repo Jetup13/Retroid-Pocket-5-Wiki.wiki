@@ -30,6 +30,7 @@ Version|Date|Note/Changes|
 1.0.0.91|02/15/25|3rd OTA Update/No longer available|
 1.0.0.104|03/05/25|4th OTA Update/No longer available|
 1.0.0.106|03/06/25|5th OTA Update/No longer available|
+1.0.0.152|06/19/25|6th OTA Update
 
 > Manual Update
 
@@ -49,7 +50,7 @@ Version|Link
 * ~The new Retroid Launcher has not been fully optimized~
 * ~WiFi location issue~
 * ~WiFi + Dock issue~
-* Sound Quality 
+* Sound Quality?
 
 <details>
 <summary>1.0.0.51 Change Log</summary> 
@@ -107,5 +108,17 @@ Version|Link
 <summary>1.0.0.106 Change Log</summary>
 
 * Fixed Wi-Fi disconnection issue occurring after the previous OTA update when Location Services were disabled
+
+</details>
+
+<details>
+<summary>1.0.0.152 Change Log</summary>
+
+* Applied Qualcomm smart audio amplifier patch to optimize speaker performance.
+* Fixed audio channel imbalance bug which causing left/right speaker volume mismatch.
+* Removed hardware-level JDSP EQ parameters to eliminate bass audio glitches.
+* Fixed low volume in game emulators by optimizing internal audio path gain managements.
+* Synchronized Qualcomm charging parameters to prevent voltage spikes during charging.
+* Addressed system reboots triggered by inserting specific TF cards.
 
 </details>
