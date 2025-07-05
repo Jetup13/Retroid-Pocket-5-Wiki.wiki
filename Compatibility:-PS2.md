@@ -102,6 +102,7 @@ Motion Gravure Series - Mori Hiroko|🇯🇵|🟩|
 Motion Gravure Series - Nemoto Harumi|🇯🇵|🟩|
 MotorStorm - Artic Edge|🇺🇸|🟦|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/MotorStorm%20-%20Arctic%20Edge%20(USA).md)
 NBA Street Vol. 2|🇺🇸|🟩|`Use OpenGL Video Backend`
+Need for Speed - Hot Pursuit 2|🇺🇸|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/Need%20for%20Speed%20-%20Hot%20Pursuit%202%20(USA).md)
 Need for Speed - Undercover|🇺🇸|🟥|
 Need for Speed - Underground|🇺🇸|🟩|
 NHL 09|🇺🇸|🟧|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/NHL%2009%20(USA)%20(v2.00).md)
