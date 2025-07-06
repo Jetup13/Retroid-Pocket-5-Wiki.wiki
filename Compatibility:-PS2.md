@@ -39,6 +39,7 @@ Burnout 3 - Takedown|🇺🇸|🟩|
 Burnout Dominator|🇺🇸|🟩|
 Burnout Revenge|🇺🇸|🟩|
 Call of Duty 2 - Big Red One|🇺🇸|🟩|
+Colin McRae Rally 2005|🇪🇺|🟥|
 Crash Nitro Kart|🇺🇸|🟩|
 Crash of the Titans|🇺🇸|🟩|
 Crash Tag Team Racing|🇺🇸|🟩|Title screen was slow but gameplay was fine
