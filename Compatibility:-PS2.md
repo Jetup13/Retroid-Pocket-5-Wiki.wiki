@@ -4,7 +4,7 @@
 
 Note|
 :-|
-[NetherSX2](https://github.com/Trixarian/test-builds/releases) 2.0.1|
+[NetherSX2](https://github.com/Trixarian/test-builds/releases) 2.0.1 v4248|
 Optimal Defaults|
 Vulkan Video Backend|
 Retroid Pocket 5|
