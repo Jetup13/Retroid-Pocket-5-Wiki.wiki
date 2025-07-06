@@ -149,6 +149,7 @@ Valkyrie Profile 2 - Silmeria|🇺🇸|🟧|`Graphic Settings > Hardware Downloa
 Winback - Cover Operations|🇺🇸|🟩|
 WRC Rally Evolved|🇪🇺|🟩|[Notes](https://github.com/Jetup13/Retroid-Pocket-5-Wiki/blob/main/notes/WRC%20-%20Rally%20Evolved%20(Europe%2C%20Australia)%20(En%2CFr%2CDe%2CEs%2CIt%2CPt%2CNo%2CFi)%20(v2.00).md)
 WRC - World Rally Championship|🇺🇸|🟥|16~44 FPS while in game
+WRC 4 - The Official Game of the FIA World Rally Championship|🇪🇺|🟦|Some menus seem broken
 WWE Smackdown vs. Raw 2007|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 X-Men Legends|🇺🇸|🟦|`Use OpenGL Video Backend`
