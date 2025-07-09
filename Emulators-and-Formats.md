@@ -844,7 +844,7 @@ _The M3U file will not work for anything but DuckStation._
 <summary>Setup 4: ES-DE M3U files</summary>
 <br>
 
-ES-DE can have [directories interpreted as files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md?ref_type=heads#directories-interpreted-as-files). This a a very convenient method to hide multidisc games and show only one entry.
+ES-DE can have [directories interpreted as files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md?ref_type=heads#directories-interpreted-as-files). This a very convenient method to hide multidisc games and show only one entry.
 
 * The name of the folder will dictate the file that will be loaded. 
 
