@@ -52,6 +52,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Danganronpa - Trigger Happy Havoc](https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.DR1)|🟩|🟥|
 [Dead Cells](https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile)|🟩|🟩|
 [Descenders](https://play.google.com/store/apps/details?id=com.noodlecake.descenders)|🟦|🟩||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Destiny Rising](https://play.google.com/store/apps/details?id=com.netease.g108na)|🟩|🟩|
 [Devil May Cry - Peak of Combat](https://play.google.com/store/apps/details?id=com.nebulajoy.act.dmcpoc)|🟩|🟧|
 [Diablo Immortal](https://play.google.com/store/apps/details?id=com.blizzard.diablo.immortal)|🟦|🟧||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Disgaea 1 Complete](https://play.google.com/store/apps/details?id=jp.nippon1.disgaearefine)|🟩|🟩|
@@ -133,6 +134,7 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 [Zenless Zone Zero](https://play.google.com/store/apps/details?id=com.HoYoverse.Nap)|🟩|🟩|`Settings > Input > UI Layout > Controller`
 [Zenonia 4](https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global)|🟩|🟥|Face buttons, when pressed, will make the screen flash orange for some reason. The only controls that work are the directional buttons.|[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
 [Zenonia 5](https://play.google.com/store/apps/details?id=com.gamevil.zenonia5.global)|🟩|🟥||[CYPH3RsD0M41N](https://github.com/CYPH3RsD0M41N)
+[Zen Pinball World](https://play.google.com/store/apps/details?id=com.zenstudios.ZenPinballWorld)|🟩|🟩||
 
 # Shizuku
 
