@@ -141,8 +141,10 @@ Game Name|Playable|Controller Support|Fixes/Notes|Tester
 * Android Settings > About handheld console > Tap Build Number 7x
 * Android Settings > System > Developer options > enable Use developer options & USB debugging
 * Download [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api)
-* Follow the Shizuku setup and link with Aurora Store
-* Open Aurora Store > ⚙️ > Settings > Installation > Installation Method > Shhizuku Installer
+* Follow the Shizuku setup within the app. For instance wireless debugging [tutorial](https://shizuku.rikka.app/guide/setup/#start-via-wireless-debugging)
+* Make sure Aurora Store is signed into the same Google Play account that's on your device
+* Open Aurora Store > ⚙️ > Settings > Installation > Installation Method > Shizuku Installer > Close Aurora Store completely 
+> Download App via Aurora Store 
 
 # Submit Entry
 
