@@ -65,11 +65,15 @@ Game Name|Playable|Controls|Notes/Fixes
 [Narcissu Web Edition](http://narcissu.insani.org/down.html)|🟩|🖱️|Used Linux build with [OnscripterYuri](https://github.com/iyzsong/OnscripterYuri)
 [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)|🟩|🎮|
 
-# Gamehub
+# Gamehub-Lite
 
-This portion is for the app Gamehub
+This portion is for the app Gamehub-Lite
 
-Game Name|Playable|Controls|Notes/Fixes
-:--------|:-------:|:---------:|:----------|
-[WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition)|🟩|🎮|
-[Vapor Trails](https://sevencrane.itch.io/vapor-trails)|🟦|🎮|
+Game|Playable|Controls|Compatibility Layer|GPU Driver|CPU Translator|Steam|Notes
+:---|:------:|:------:|:-----------------:|:--------:|:------------:|:---:|:----
+HoloCure – Save the Fans!|🟧|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|640x360
+Jet Set Radio|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Small flashing textures
+Milk outside a bag of milk outside a bag of milk|🟩|🎮🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Press F to enter fullscreen
+Ridge Racer Unbounded|🟧|🎮🖱️|Proton10.0arm64x-2|turnip_v25.3.0_R6_mem|Fex-20251025|🟩|960xx544 & Lock FPS @30. Crashes randomly
+TRAUMA|🟩|🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
+Ultra Street Fighter IV|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
