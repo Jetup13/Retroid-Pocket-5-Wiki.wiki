@@ -1,5 +1,16 @@
 # Glossary
 
+ Item|Note|
+:---:|:---|
+🟩|Playable with little to no issues (Game is enjoyable to play)
+🟦|Playable with minor FPS dips, graphical errors, or has issues in non-essential areas. 
+🟧|Playable with consistent FPS dips &/or graphical errors. Some might not find it an enjoyable experience
+🟥|Not playable or enjoyable experience
+🖱️|Mouse and Keyboard settings used
+🎮|Gamepad settings used
+
+# Winlator
+
 Note||
 :---|:---
 [Winlator.glibcmod](https://github.com/coffincolors/winlator/releases)|
@@ -8,15 +19,6 @@ Note||
 Retroid Pocket 5|
 High Performance Mode|
 15 Minute Playtime or until crash|
-
-Item|Note|
-:---:|:---|
-🟩|Playable with little to no issues (Game is enjoyable to play)
-🟦|Playable with minor FPS dips, graphical errors, or has issues in non-essential areas. 
-🟧|Playable with consistent FPS dips &/or graphical errors. Some might not find it an enjoyable experience
-🟥|Not playable or enjoyable experience
-🖱️|Mouse and Keyboard settings used
-🎮|Gamepad settings used
 
 
 <details>
@@ -57,8 +59,6 @@ RC File|Default
 Startup Selection|Aggressive (Stop services on startup)
 
 </details>
-
-# Games
 
 Game Name|Playable|Controls|Notes/Fixes
 :--------|:-------:|:---------:|:----------|
