@@ -27,6 +27,7 @@ High Performance Mode|
 
 * Unless otherwise noted these are the settings that are used
 * If its not within this list then assume it uses the container defaults
+* Due to Winlator constantly changing, this list is most likely outdated
 
 
 Category|Setting
