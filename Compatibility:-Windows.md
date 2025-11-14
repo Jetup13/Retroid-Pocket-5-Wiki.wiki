@@ -71,9 +71,11 @@ This portion is for the app Gamehub-Lite
 
 Game|Playable|Controls|Compatibility Layer|GPU Driver|CPU Translator|Steam|Notes
 :---|:------:|:------:|:-----------------:|:--------:|:------------:|:---:|:----
+Bomb Rush Cyberfunk|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings for more stability
+CHAOS;HEAD NOAH|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 HoloCure – Save the Fans!|🟧|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|640x360
 Jet Set Radio|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Small flashing textures
 Milk outside a bag of milk outside a bag of milk|🟩|🎮🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Press F to enter fullscreen
-Ridge Racer Unbounded|🟧|🎮🖱️|Proton10.0arm64x-2|turnip_v25.3.0_R6_mem|Fex-20251025|🟩|960xx544 & Lock FPS @30. Crashes randomly
+Ridge Racer Unbounded|🟧|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|960xx544 & Lock FPS @30. Crashes randomly
 TRAUMA|🟩|🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
 Ultra Street Fighter IV|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
