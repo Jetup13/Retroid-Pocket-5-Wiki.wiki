@@ -81,6 +81,7 @@ Jet Set Radio|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Sma
 Jigoku Kisetsukan - Sense of the Seasons|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Milk outside a bag of milk outside a bag of milk|🟩|🎮🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Press F to enter fullscreen
 Ridge Racer Unbounded|🟧|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|960xx544 & Lock FPS @30. Crashes randomly
+THE KING OF FIGHTERS XII GLOBAL EDITION|🟦|🎮|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|Doesn't quite feel perfectly smooth
 To the Moon|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|
 TRAUMA|🟩|🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
 Ultra Street Fighter IV|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
