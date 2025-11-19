@@ -59,6 +59,7 @@ Dynasty Warriors 4 - Xtreme Legends|🇺🇸|🟩|
 Dynasty Warriors 4|🇺🇸|🟩|
 Dynasty Warriors 5 - Xtreme Legends|🇺🇸|🟩|
 Dynasty Warriors 5|🇺🇸|🟩|
+Dynasty Warriors 6|🇺🇸|🟩|`Advanced Settings > Texture Offset 500x & 500y` to fix misaligned text
 Enter the Matrix|🇺🇸|🟩|
 Everygrace|🇺🇸|🟩|
 FIFA Street|🇺🇸|🟩|
