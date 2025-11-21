@@ -68,7 +68,24 @@ Game Name|Playable|Controls|Notes/Fixes
 
 # Gamehub-Lite
 
-This portion is for the app Gamehub-Lite
+* All games tested are are done with the following:
+
+Name|
+:-----|
+Retroid Pocket 5
+Gamehub-Lite
+15 minute playtime, 1 or 2 levels, or until consistent crash
+
+## Generic Settings
+
+Two settings you should first try to get games launching with Steam
+
+Compatibility Layer|Translation Params|Dinput Library|Skip Audio/Video Decode|GPU Driver|Surface Format|Audio Driver|DXDK Version|VKD3D Version|CPU Core Limit|
+:-------|:-----|:-------|:-----|:-------|:-----|:-------|:-----|:-------|:-----|
+Proton10.0arm64x-2|Performance|Prefer Native|Off|Turnip_v25.0.0_R1|RGBA8|Pulse|dxvk-2.3.1-async|vkd2.3.1-async|Fex-20251025|
+Proton9.0-x64x-3|Performance|Prefer Native|Off|Turnip_v25.0.0_R1|RGBA8|Pulse|dxvk-2.3.1-async|vkd2.3.1-async|Box64-0.38|
+
+## Games
 
 Game|Playable|Controls|Compatibility Layer|GPU Driver|CPU Translator|Steam|Notes
 :---|:------:|:------:|:-----------------:|:--------:|:------------:|:---:|:----
