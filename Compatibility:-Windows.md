@@ -101,6 +101,7 @@ Jigoku Kisetsukan - Sense of the Seasons|🟩|🎮|Proton10.0arm64x-2|Turnip_v25
 Milk outside a bag of milk outside a bag of milk|🟩|🎮🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Press F to enter fullscreen
 Project Rhombus|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Quake (2021)|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+Relic Hunters Zero - Remix|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Ridge Racer Unbounded|🟧|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|960xx544 & Lock FPS @30. Crashes randomly
 ScourgeBringer|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Sea of Stars|🟦|🎮|Proton10.0-x64-1|Turnip_v25.0.0_R1|Box64-0.38|🟩|
