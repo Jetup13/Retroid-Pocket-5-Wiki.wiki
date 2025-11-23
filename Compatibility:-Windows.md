@@ -94,6 +94,7 @@ CHAOS;HEAD NOAH|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩
 Demonschool|🟦|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Disable VKD3D Version so it plays in DX11 mod. dxvk-v2.6.2-1async used
 Dusk Diver|🟥|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings. Playable yet had consistent crashing
 Everyday Shooter|🟥|NA|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Application load error 2:0000065558
+Fire Pro Wrestling World|🟥|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Hard crashes the device while loading a wrestler
 HoloCure – Save the Fans!|🟧|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|640x360
 Jet Set Radio|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Small flashing textures
 Jigoku Kisetsukan - Sense of the Seasons|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
