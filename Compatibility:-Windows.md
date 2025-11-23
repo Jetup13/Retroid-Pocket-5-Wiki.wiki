@@ -104,7 +104,7 @@ Ridge Racer Unbounded|🟧|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|
 ScourgeBringer|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Sea of Stars|🟦|🎮|Proton10.0-x64-1|Turnip_v25.0.0_R1|Box64-0.38|🟩|
 Titan Souls|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
-THE KING OF FIGHTERS XII GLOBAL EDITION|🟦|🎮|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|Doesn't quite feel perfectly smooth
+THE KING OF FIGHTERS XII GLOBAL EDITION|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|Enable Steam Client and Turn on Offline mode
 To the Moon|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|
 TRAUMA|🟩|🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
 Ultra Street Fighter IV|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
