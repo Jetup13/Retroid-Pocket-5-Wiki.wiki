@@ -89,16 +89,19 @@ Proton9.0-x64x-3|Performance|Prefer Native|Off|Turnip_v25.0.0_R1|RGBA8|Pulse|dxv
 
 Game|Playable|Controls|Compatibility Layer|GPU Driver|CPU Translator|Steam|Notes
 :---|:------:|:------:|:-----------------:|:--------:|:------------:|:---:|:----
-Bomb Rush Cyberfunk|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings for more stability
+Bomb Rush Cyberfunk|🟦|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings for more stability
 CHAOS;HEAD NOAH|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Demonschool|🟦|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Disable VKD3D Version so it plays in DX11 mod. dxvk-v2.6.2-1async used
 Dusk Diver|🟥|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings. Playable yet had consistent crashing
 Everyday Shooter|🟥|NA|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Application load error 2:0000065558
 Fire Pro Wrestling World|🟥|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Hard crashes the device while loading a wrestler
-HoloCure – Save the Fans!|🟧|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|640x360
+HoloCure – Save the Fans!|🟧|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|640x360
 Jet Set Radio|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Small flashing textures
 Jigoku Kisetsukan - Sense of the Seasons|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+Lofi Ping Pong|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|
 Milk outside a bag of milk outside a bag of milk|🟩|🎮🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Press F to enter fullscreen
+Narcissu 1 & 2|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+Overture|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Project Rhombus|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Quake (2021)|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Relic Hunters Zero - Remix|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
