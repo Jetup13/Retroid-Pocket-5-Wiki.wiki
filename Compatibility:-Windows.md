@@ -100,8 +100,8 @@ Jet Set Radio|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Sma
 Jigoku Kisetsukan - Sense of the Seasons|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Lofi Ping Pong|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|
 Milk outside a bag of milk outside a bag of milk|🟩|🎮🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Press F to enter fullscreen
-Narcissu 1 & 2|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
-Overture|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+Narcissu 1 & 2|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+Overture|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Project Rhombus|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Quake (2021)|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Relic Hunters Zero - Remix|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
