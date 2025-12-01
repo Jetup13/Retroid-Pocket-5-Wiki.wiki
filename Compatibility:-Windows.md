@@ -102,6 +102,7 @@ Lofi Ping Pong|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|
 Milk outside a bag of milk outside a bag of milk|🟩|🎮🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Press F to enter fullscreen
 Narcissu 1 & 2|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Overture|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+Panzer Dragoon Remake|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|960x544 resolution & VSync Disabled
 Project Rhombus|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Quake (2021)|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Relic Hunters Zero - Remix|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
