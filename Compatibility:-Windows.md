@@ -91,7 +91,7 @@ Game|Playable|Controls|Compatibility Layer|GPU Driver|CPU Translator|Steam|Notes
 :---|:------:|:------:|:-----------------:|:--------:|:------------:|:---:|:----
 Bomb Rush Cyberfunk|🟦|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings for more stability
 CHAOS;HEAD NOAH|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
-CHRONO Trigger🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+CHRONO Trigger|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Demonschool|🟦|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Disable VKD3D Version so it plays in DX11 mod. dxvk-v2.6.2-1async used
 Dusk Diver|🟥|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings. Playable yet had consistent crashing
 Everhood🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
