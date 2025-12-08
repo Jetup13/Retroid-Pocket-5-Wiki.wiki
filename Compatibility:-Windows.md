@@ -91,26 +91,34 @@ Game|Playable|Controls|Compatibility Layer|GPU Driver|CPU Translator|Steam|Notes
 :---|:------:|:------:|:-----------------:|:--------:|:------------:|:---:|:----
 Bomb Rush Cyberfunk|🟦|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings for more stability
 CHAOS;HEAD NOAH|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+CHRONO Trigger🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Demonschool|🟦|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Disable VKD3D Version so it plays in DX11 mod. dxvk-v2.6.2-1async used
 Dusk Diver|🟥|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|Low settings. Playable yet had consistent crashing
 Everyday Shooter|🟥|NA|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Application load error 2:0000065558
 Fire Pro Wrestling World|🟥|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Hard crashes the device while loading a wrestler
+Fotonica|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 HoloCure – Save the Fans!|🟧|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|640x360
+Hotshot Racing|🟧|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.39|🟩|Crashed once
 Jet Set Radio|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Small flashing textures
 Jigoku Kisetsukan - Sense of the Seasons|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Lofi Ping Pong|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|
 Milk outside a bag of milk outside a bag of milk|🟩|🎮🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|Press F to enter fullscreen
+Mitsurugi Kamui Hikae🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Narcissu 1 & 2|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Overture|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Panzer Dragoon Remake|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|960x544 resolution & VSync Disabled
+Psychonauts|🟩|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Project Rhombus|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Quake (2021)|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Relic Hunters Zero - Remix|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Ridge Racer Unbounded|🟧|🎮🖱️|Proton10.0arm64x-2|Turnip_v25.3.0_R6_mem|Fex-20251025|🟩|960xx544 & Lock FPS @30. Crashes randomly
 ScourgeBringer|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Sea of Stars|🟦|🎮|Proton10.0-x64-1|Turnip_v25.0.0_R1|Box64-0.38|🟩|
+Super House of Dead Ninjas|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 Titan Souls|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
+THE KING OF FIGHTERS 2002 UNLIMITED MATCH|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Launch second executable 
 THE KING OF FIGHTERS XII GLOBAL EDITION|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|Enable Steam Client and Turn on Offline mode
+THE KING OF FIGHTERS XII STEAM EDITION|🟩|🎮|Proton10.0arm64x-2|Turnip_v25.0.0_R1|Fex-20251025|🟩|
 To the Moon|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.38|🟩|
 TRAUMA|🟩|🖱️|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
 Ultra Street Fighter IV|🟩|🎮|Proton9.0-x64-3|Turnip_v25.0.0_R1|Box64-0.37-b1|🟩|
