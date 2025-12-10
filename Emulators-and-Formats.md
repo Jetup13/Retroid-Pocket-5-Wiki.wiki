@@ -935,7 +935,60 @@ _Note that the generate cmd only works for certain xml files so far_
 
 # Moonlight Files
 
-### Moonlight File Generator script
+### Artemis
+
+* Artemis is an actively developed Adnroid Moonlight port. It includes user friendly frontend features
+
+App|
+:---
+[Artemis Android](https://github.com/ClassicOldSong/moonlight-android/releases)|
+[Apollo server](https://github.com/ClassicOldSong/Apollo)|
+
+<details>
+<summary>Daijishou Artemis Setup</summary>
+<br>
+
+[Daijishou Wiki](https://github.com/TapiocaFox/Daijishou/wiki/Players-and-File-Extensions#moonlight-game-streaming)
+
+</details>
+
+<details>
+<summary>ES-DE Artemis Setup</summary>
+<br>
+
+* Artemis is not officially added to ES-DE yet so you'll need to manually create an entry
+* Create `es_find_rules.xml` and `es_systems.xml` files ([ES-DE Wiki](https://gitlab.com/es-de/emulationstation-de/-/blob/master/INSTALL.md#es_systemsxml))
+* .art files can be generated from the Artemis app (Long press game/application > Export Launcher File) and localhost page
+
+> es_find_rules.xml
+
+```
+    <emulator name="Artemis">
+        <rule type="androidpackage">
+			<entry>com.limelight.noir/com.limelight.ShortcutTrampoline</entry>
+        </rule>
+    </emulator>
+```
+
+> es_system.xml
+
+```
+    <system>
+        <name>moonlight</name>
+        <fullname>Moonlight Game Streaming</fullname>
+        <path>%ROMPATH%/moonlight</path>
+        <extension>.art</extension>
+		<command label="Artemis">%EMULATOR_Artemis% %ACTION%=android.intent.action.VIEW %DATA%=%ROMSAF%</command>
+        <platform>moonlight</platform>
+        <theme>moonlight</theme>
+    </system>
+```
+
+</details>
+
+### Moonlight File Generator script (Old)
+
+* Please use Artemis instead as its activily developed and user friendly
 
 Needed|Info
 :-----|:----
@@ -951,7 +1004,7 @@ Install Moonlight on Android > Link PC
 Run MoonlightFileGenerator.py > Locate Moonlight.ini within Moonlight portable folder|*\Moonlight Game Streaming Project\Moonlight.ini
 Select button based on frontend being used
 
-### Daijishou Moonlight
+### Daijishou Moonlight (Old)
 
 <details>
 <summary>Daijishou Moonlight Setup</summary>
@@ -964,7 +1017,7 @@ Select button based on frontend being used
 
 </details>
 
-### ES-DE Moonlight
+### ES-DE Moonlight (Old)
 
 <details>
 <summary>ES-DE Moonlight Setup</summary>
@@ -972,7 +1025,7 @@ Select button based on frontend being used
 
 1. Select "Create ES-DE Moonlight files"
 2. Copy the moonlight folder and files it generated near your Moonlight.ini folder to your device
-3. Add Moonlight to your `es_find_rules.xml` and `es_system.xml`
+3. Add Moonlight to your `es_find_rules.xml` and `es_systems.xml`
 
 > es_find_rules.xml
 
