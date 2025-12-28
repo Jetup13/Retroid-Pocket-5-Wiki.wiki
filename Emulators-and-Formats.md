@@ -724,8 +724,9 @@ Required BIOS| ecwolf.pk3
 ### M3U File Generator python script
 
 * [M3U File Generator python script](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/M3UGenerator.pyw) (Right-Click > Download)
+* [M3U File Generator simple HTML version](https://raw.githubusercontent.com/Jetup13/Retroid-Pocket-4-Pro-Wiki/main/Files/M3UGenerator.html) (Right-Click > Download)
 
-1. Place script inside folder you want to generate m3u
+1. Place python script inside folder you want to generate m3u
 2. Select one of the options
 3. Click `Submit`
 
