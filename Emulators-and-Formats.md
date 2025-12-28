@@ -7,7 +7,7 @@ This is just simply a list of systems, emulators available, rom formats, and bio
 * This doesn't take into account if the emulator works on the Retroid Pocket 5
 * Some BIOS are optional 
 * Some BIOS for RetroArch need to be in folders
-* RetroArch BIOS need to be place in the `RetroArch\system` folder
+* RetroArch BIOS need to be place in the `RetroArch\system\` folder
 
 ## 3DO Interactive Multiplayer
 Category|Information
