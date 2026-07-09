@@ -154,7 +154,29 @@ WRC 4 - The Official Game of the FIA World Rally Championship|🇪🇺|🟦|Some
 WWE Smackdown vs. Raw 2007|🇺🇸|🟩|
 WWE Smackdown! Here Comes the Pain|🇺🇸|🟩|`Use OpenGL Video Backend`
 X-Men Legends|🇺🇸|🟦|`Use OpenGL Video Backend`
-Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there  
+Xenosaga - Episode I - Der Wille zur Macht|🇺🇸|🟦|Slight FPS drops here and there
+
+# ARMSX2
+
+* All games tested using the following unless noted:
+
+Note|
+:-|
+ARMSX2 Refresh v38
+Retroid Pocket 5
+High Performance Mode
+GameDB Fixes enabled
+Vulkan
+Optimal Settings
+15 Minute Playtime
+
+Game|Region|Playable|Fixes/Notes
+:---|:----:|:------:|:----------
+Grand Theft Auto - Liberty City Stories|🇺🇸|🟩|
+Gran Turismo 3|🇺🇸|🟦|Renderer > Hardware Download Mode > Disabled
+Gran Turismo 4|🇺🇸|🟦|Renderer > Hardware Download Mode > Disabled
+Ridge Racer V|🇺🇸|🟦|Known graphical issues for cars with hardware renderer
+SSX 3|🇺🇸|🟦|Renderer > Hardware Download Mode > Disabled
 
 # Submit Entry
 
