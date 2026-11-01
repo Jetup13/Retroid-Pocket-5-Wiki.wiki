@@ -795,6 +795,9 @@ Now your preferred front-end will only scan and show one file instead of three (
 <summary>Setup 3: M3U file with content in another folder for Duckstation</summary>
 <br>
 
+<details>
+<summary>DuckStation (Old)</summary>
+
 DuckStation requires URI paths if file is in a seperate directory.
 
 * Ensure DuckStation has permissions to the multidisc folder
@@ -837,6 +840,54 @@ roms/psxmulti/Chrono Cross (USA) (Disc 2).chd|
 
 _The M3U file will not work for anything but DuckStation._
 
+_If the M3U is valid it will show up in DuckStation itself._
+
+_M3U support may be removed in the future as its no longer needed within DuckStation itself._
+
+</details>
+
+<details>
+<summary>DuckStation (Beta)</summary>
+<br>
+
+DuckStation requires URI paths if file is in a seperate directory.
+
+* Ensure DuckStation has permissions to the multidisc folder
+> DuckStation > ☰ > Game Folder > +
+
+We'll use these paths in examples shown:
+
+Path|Note
+:---|:---|
+roms/psx/|Path of your normal psx games & m3u files
+roms/psxmulti/|Path of multidisc psx games
+
+* Path Example for `roms/psxmulti/`
+
+Path|Note
+:---|:---|
+`/android_content/com.android.externalstorage.documents/tree@primary/roms/psxmulti/document@primary/roms/psxmulti/`|Internal Storage
+`/android_content/com.android.externalstorage.documents/tree@STRINGOFNUMBERS&LETTERS/roms/psxmulti/document@STRINGOFNUMBERS&LETTERS/roms/psxmulti/`|Replace `STRINGOFNUMBERS&LETTERS` with your own
+
+* You can view your path by opening DuckStation > ☰ > Game Folder
+* Let's use Chrono Cross (USA).m3u as an example while using internal storage. 
+
+Path|Note
+:---|:---
+roms/psx/Chrono Cross (USA).m3u|
+roms/psxmulti/Chrono Cross (USA) (Disc 1).chd|
+roms/psxmulti/Chrono Cross (USA) (Disc 2).chd|
+`/android_content/com.android.externalstorage.documents/tree@primary/roms/psxmulti/document@primary/roms/psxmulti/Chrono Cross (USA) (Disc 1).chd`|m3u file line 1
+`/android_content/com.android.externalstorage.documents/tree@primary/roms/psxmulti/document@primary/roms/psxmulti/Chrono Cross (USA) (Disc 2).chd`|m3u file line 2
+
+
+_The M3U file will not work for anything but DuckStation._
+
+_If the M3U is valid it will show up in DuckStation itself._
+
+_M3U support may be removed in the future as its no longer needed within DuckStation itself._
+
+</details>
 </details>
 
 ### Setup 4
